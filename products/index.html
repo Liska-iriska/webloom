@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Products — WEBLOOM</title>
+  <meta name="description"
+    content="WEBLOOM products: wellness essentials for balanced meals, easy hydration and daily rituals — chosen by our nutritionists.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Epilogue:wght@300;400;500;600&family=Inter:wght@400;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/products.css">
+</head>
+
+<body id="top" class="page-products">
+
+  <!-- ============ HEADER ============ -->
+  <header class="nav" id="nav">
+    <a class="nav__logo" href="../index.html" aria-label="WEBLOOM — home">
+      <img src="../assets/logo.svg" alt="WEBLOOM">
+    </a>
+
+    <nav class="nav__pill" id="navMenu" aria-label="Main">
+      <a href="../index.html">Home</a>
+      <a href="index.html" aria-current="page">Products</a>
+      <a href="../index.html#about">About</a>
+      <button class="nav__signin nav__signin--mobile" type="button"
+        data-modal="The Sign In button works, but this page does not exist yet.">Sign In</button>
+    </nav>
+
+    <button class="btn btn--white nav__signin nav__signin--desktop" type="button"
+      data-modal="The Sign In button works, but this page does not exist yet.">Sign In</button>
+
+    <button class="nav__burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false"
+      aria-controls="navMenu">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero">
+      <img class="hero__img" src="../assets/images/products-hero-woman-in-grass.png" alt="Woman lying in the grass">
+      <div class="hero__shade"></div>
+
+      <div class="hero__content">
+        <h1 class="hero__title reveal">Everyday wellness essentials.</h1>
+        <p class="hero__note reveal" style="--d:120ms">Chosen by our nutritionists for your everyday routine.</p>
+      </div>
+    </section>
+
+    <!-- ============ INTRO + FEATURED BOTTLE ============ -->
+    <section class="pintro" id="intro">
+      <h2 class="headline reveal">Great tools are the support <img class="inline-img"
+          src="../assets/images/inline-lime-circle.png" alt=""> for balanced meals, easy hydration<img
+          class="inline-img inline-img--sp" src="../assets/images/inline-bottle-mint-circle.png" alt="">, and daily
+        rituals <img class="inline-img" src="../assets/images/inline-waterfall-circle.png" alt=""> every day.</h2>
+
+      <div class="pfeature">
+        <figure class="pfeature__img reveal">
+          <img src="../assets/images/feature-glass-bottle-with-limes.png"
+            alt="Green glass bottle with a bamboo lid surrounded by limes and mint">
+        </figure>
+        <div class="pfeature__card reveal" style="--d:120ms">
+          <div>
+            <p class="label" role="img" aria-label="WEBLOOM"></p>
+            <h3 class="pfeature__title">The glass bottles with bamboo lid</h3>
+            <p class="pfeature__p pfeature__p--first">A durable glass bottle with a silicone sleeve and bamboo lid that
+              make every workout feel easier and safer, chosen by our studio experts.</p>
+            <p class="pfeature__p">Designed to support your active lifestyle all year round, at the gym, outdoors or at
+              home. Pick your favorite color and keep your energy and motivation at a high level. Small daily steps
+              lead to big changes.</p>
+          </div>
+          <a class="btn btn--outline" href="#catalog">View Products</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WELLNESS FAVORITES ============ -->
+    <section class="pfav" id="favorites">
+      <div class="pfav__head">
+        <h2 class="pfav__title reveal">Find your wellness favorites</h2>
+        <div class="pfav__actions reveal" style="--d:100ms">
+          <a class="pill is-active" href="#catalog">Shop All</a>
+          <button class="pill" type="button"
+            data-modal="The New Arrivals button works, but this page does not exist yet.">New Arrivals</button>
+        </div>
+      </div>
+      <div class="pfav__cards">
+        <article class="pcard pcard--feat reveal" style="--d:0ms">
+          <img class="pcard__img" src="../assets/images/product-plate-3-section-deep-moss2.png"
+            alt="3-section divided plate in deep moss green" loading="lazy">
+          <div class="pcard__meta">
+            <span class="pcard__id">(12)</span>
+            <h3 class="pcard__name">3-section divided plate (deep moss)</h3>
+            <span class="pcard__price">$45.00</span>
+          </div>
+        </article>
+        <article class="pcard pcard--feat reveal" style="--d:100ms">
+          <img class="pcard__img" src="../assets/images/product-glass-bottle-deep-moss2.png"
+            alt="Glass bottle with a deep moss silicone sleeve and bamboo lid" loading="lazy">
+          <div class="pcard__meta">
+            <span class="pcard__id">(40)</span>
+            <h3 class="pcard__name">Glass bottle (deep moss)</h3>
+            <span class="pcard__price">$26.00</span>
+          </div>
+        </article>
+        <article class="pcard pcard--feat pcard--wide reveal" style="--d:200ms">
+          <span class="pcard__badge">Sale</span>
+          <img class="pcard__img" src="../assets/images/product-wellness-cookbook-set2.png"
+            alt="Yoga mat, dumbbells and the WEBLOOM cookbook set" loading="lazy">
+          <div class="pcard__meta">
+            <span class="pcard__id">(33)</span>
+            <h3 class="pcard__name">Wellness &amp; cookbook set</h3>
+            <span class="pcard__price"><s>$312.00</s> $249.00</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ GALLERY ============ -->
+    <section class="pgallery" id="gallery">
+      <div class="pgallery__head">
+        <h2 class="pgallery__title reveal">Everything you need to cook fresh, hydrate and move with ease at home</h2>
+        <p class="pgallery__text reveal" style="--d:100ms">Everything here is picked by our team to fit real life, from
+          a busy
+          kitchen to a quick workout in your room. Fresh ideas and practical tools for eating well, staying hydrated and
+          keeping movement close, every single day. Choose the tools that suit your goals and your home, and enjoy
+          setup.</p>
+      </div>
+      <div class="pgallery__row">
+        <figure class="pgallery__item pgallery__item--side pgallery__item--left reveal">
+          <img src="../assets/images/gallery-glass-bottle-on-palm-leaf.png"
+            alt="Glass bottle with a bamboo lid next to a palm leaf" loading="lazy">
+        </figure>
+        <figure class="pgallery__item pgallery__item--main reveal" style="--d:100ms">
+          <img src="../assets/images/gallery-wellness-set-on-white.png"
+            alt="Kettlebell, cookbook, glass bottles, dumbbells, mint and lime on a white surface" loading="lazy">
+        </figure>
+        <figure class="pgallery__item pgallery__item--side pgallery__item--right reveal" style="--d:200ms">
+          <img src="../assets/images/gallery-egg-salad-bowl-on-marble.png"
+            alt="Bowl of spinach salad with an egg on a marble table" loading="lazy">
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ CATALOG ============ -->
+    <section class="pshop" id="catalog">
+      <div class="pfilters" id="filters" role="group" aria-label="Product categories">
+        <button class="pill is-active" type="button" data-filter="all" aria-pressed="true">Shop All</button>
+        <button class="pill" type="button" data-filter="nutrition-tools" aria-pressed="false">Nutrition Tools</button>
+        <button class="pill" type="button" data-filter="sets" aria-pressed="false">Sets</button>
+        <button class="pill" type="button" data-filter="daily-rituals" aria-pressed="false">Daily Rituals</button>
+        <button class="pill" type="button" data-filter="hydration" aria-pressed="false">Hydration</button>
+      </div>
+
+      <div class="ptoolbar">
+        <div class="psort" id="sort">
+          <span class="psort__label" id="sortLabel">Sort:</span>
+          <button class="psort__btn" id="sortBtn" type="button" aria-haspopup="listbox" aria-expanded="false"
+            aria-labelledby="sortLabel sortBtn"><span id="sortValue">featured</span></button>
+          <ul class="psort__list" id="sortList" role="listbox" tabindex="-1" aria-labelledby="sortLabel">
+            <li role="option" data-sort="featured" aria-selected="true">featured</li>
+            <li role="option" data-sort="price-asc" aria-selected="false">price: low to high</li>
+            <li role="option" data-sort="price-desc" aria-selected="false">price: high to low</li>
+            <li role="option" data-sort="name" aria-selected="false">name: A–Z</li>
+          </ul>
+        </div>
+
+        <div class="ptoolbar__right">
+          <span class="pcount" id="count" aria-live="polite">12 products</span>
+          <div class="pview" role="group" aria-label="Products per row">
+            <button type="button" class="pview__btn pview__btn--1" data-cols="1" aria-label="1 per row"
+              aria-pressed="false">
+              <svg viewBox="0 0 17 17" aria-hidden="true" fill="currentColor">
+                <rect width="17" height="17" rx="2" />
+              </svg>
+            </button>
+            <button type="button" class="pview__btn pview__btn--2" data-cols="2" aria-label="2 per row"
+              aria-pressed="false">
+              <svg viewBox="0 0 17 17" aria-hidden="true" fill="currentColor">
+                <rect width="8" height="8" rx="2" />
+                <rect x="9" width="8" height="8" rx="2" />
+                <rect y="9" width="8" height="8" rx="2" />
+                <rect x="9" y="9" width="8" height="8" rx="2" />
+              </svg>
+            </button>
+            <button type="button" class="pview__btn pview__btn--3" data-cols="3" aria-label="3 per row"
+              aria-pressed="false">
+              <svg viewBox="0 0 26 17" aria-hidden="true" fill="currentColor">
+                <rect width="8" height="8" rx="2" />
+                <rect x="9" width="8" height="8" rx="2" />
+                <rect x="18" width="8" height="8" rx="2" />
+                <rect y="9" width="8" height="8" rx="2" />
+                <rect x="9" y="9" width="8" height="8" rx="2" />
+                <rect x="18" y="9" width="8" height="8" rx="2" />
+              </svg>
+            </button>
+            <button type="button" class="pview__btn pview__btn--4" data-cols="4" aria-label="4 per row"
+              aria-pressed="true">
+              <svg viewBox="0 0 35 17" aria-hidden="true" fill="currentColor">
+                <rect width="8" height="8" rx="2" />
+                <rect x="9" width="8" height="8" rx="2" />
+                <rect x="18" width="8" height="8" rx="2" />
+                <rect x="27" width="8" height="8" rx="2" />
+                <rect y="9" width="8" height="8" rx="2" />
+                <rect x="9" y="9" width="8" height="8" rx="2" />
+                <rect x="18" y="9" width="8" height="8" rx="2" />
+                <rect x="27" y="9" width="8" height="8" rx="2" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pgrid" id="grid" data-cols="4">
+        <article class="pcard reveal" style="--d:0ms" data-cat="daily-rituals" data-price="26.00"
+          data-name="Kettlebell 7kg (gray)" data-order="0">
+          <span class="pcard__cat">daily rituals</span>
+          <img class="pcard__img" src="../assets/images/product-kettlebell-7kg-gray.png" alt="Gray 7 kg kettlebell"
+            loading="lazy">
+          <div class="pcard__meta">
+            <span class="pcard__id">(37)</span>
+            <h3 class="pcard__name">Kettlebell 7kg (gray)</h3>
+            <span class="pcard__price">$26.00</span>
+          </div>
+        </article>
+        <article class="pcard reveal" style="--d:70ms" data-cat="daily-rituals" data-price="35.00"
+          data-name="Dumbbells 1kg (deep moss)" data-order="1">
+          <span class="pcard__cat">daily rituals</span>
+          <img class="pcard__img" src="../assets/images/product-dumbbells-1kg-deep-moss.png"
+            alt="Pair of 1 kg dumbbells in deep moss green" loading="lazy">
+          <div class="pcard__meta">
+            <span class="pcard__id">(31)</span>
+            <h3 class="pcard__name">Dumbbells 1kg (deep moss)</h3>
+            <span class="pcard__price">$35.00</span>
+          </div>
+        </article>
+        <article class="pcard reveal" style="--d:140ms" data-cat="nutrition-tools" data-price="79.00"
+          data-name="WEBLOOM cookbook" data-order="2">
+          <span class="pcard__cat">nutrition tools</span>
+          <img class="pcard__img" src="../assets/images/product-webloom-cookbook.png"
+            alt="WEBLOOM nutrition studio cookbook" loading="lazy">
+          <div class="pcard__meta">
+            <span class="pcard__id">(17)</span>
+            <h3 class="pcard__name">WEBLOOM cookbook</h3>
+            <span class="pcard__price">$79.00</span>
+          </div>
+        </article>
+        <article class="pcard reveal" style="--d:210ms" data-cat="nutrition-tools" data-price="45.00"
+          data-name="4-section divided plate (gray)" data-order="3">
+          <span class="pcard__cat">nutrition tools</span>
+          <img class="pcard__img" src="../assets/images/product-plate-4-section-gray.png"
+            alt="4-section divided plate in gray" loading="lazy">
+          <div class="pcard__meta">
+            <span class="pcard__id">(8)</span>
+            <h3 class="pcard__name">4-section divided plate (gray)</h3>
+            <span class="pcard__price">$45.00</span>
+          </div>
+        </article>
+        <article class="pcard reveal" style="--d:0ms" data-cat="hydration" data-price="26.00"
+          data-name="Glass bottle (deep moss)" data-order="4">
+          <span class="pcard__cat">hydration</span>
+          <img class="pcard__img" src="../assets/images/product-glass-bottle-deep-moss.png"
+            alt="Glass bottle with a deep moss silicone sleeve and bamboo lid" loading="lazy">
+          <div class="pcard__meta">
+            <span class="pcard__id">(40)</span>
+            <h3 class="pcard__name">Glass bottle (deep moss)</h3>
+            <span class="pcard__price">$26.00</span>
+          </div>
+        </article>
+        <article class="pcard reveal" style="--d:70ms" data-cat="daily-rituals sets" data-price="249.00"
+          data-name="Wellness &amp; cookbook set" data-order="5">
+          <span class="pcard__cat">daily rituals</span>
+          <img class="pcard__img" src="../assets/images/product-wellness-cookbook-set.png"
+            alt="Yoga mat, dumbbells and the WEBLOOM cookbook set" loading="lazy">
+          <div class="pcard__meta">
+            <span class="pcard__id">(33)</span>
+            <h3 class="pcard__name">Wellness &amp; cookbook set</h3>
+            <span class="pcard__price"><s>$312.00</s> $249.00</span>
+          </div>
+        </article>
+        <article class="pcard reveal" style="--d:140ms" data-cat="nutrition-tools" data-price="45.00"
+          data-name="4-section divided plate (deep moss)" data-order="6">
+          <span class="pcard__cat">nutrition tools</span>
+          <img class="pcard__img" src="../assets/images/product-plate-4-section-deep-moss.png"
+            alt="4-section divided plate in deep moss green" loading="lazy">
+          <div class="pcard__meta">
+            <span class="pcard__id">(7)</span>
+            <h3 class="pcard__name">4-section divided plate (deep moss)</h3>
+            <span class="pcard__price">$45.00</span>
+          </div>
+        </article>
+        <article class="pcard reveal" style="--d:210ms" data-cat="daily-rituals" data-price="26.00"
+          data-name="Kettlebell 3kg (deep moss)" data-order="7">
+          <span class="pcard__cat">daily rituals</span>
+          <img class="pcard__img" src="../assets/images/product-kettlebell-3kg-deep-moss.png"
+            alt="Deep moss 3 kg kettlebell" loading="lazy">
+          <div class="pcard__meta">
+            <span class="pcard__id">(35)</span>
+            <h3 class="pcard__name">Kettlebell 3kg (deep moss)</h3>
+            <span class="pcard__price">$26.00</span>
+          </div>
+        </article>
+        <article class="pcard reveal" style="--d:0ms" data-cat="nutrition-tools" data-price="45.00"
+          data-name="3-section divided plate (deep moss)" data-order="8">
+          <span class="pcard__cat">nutrition tools</span>
+          <img class="pcard__img" src="../assets/images/product-plate-3-section-deep-moss.png"
+            alt="3-section divided plate in deep moss green" loading="lazy">
+          <div class="pcard__meta">
+            <span class="pcard__id">(12)</span>
+            <h3 class="pcard__name">3-section divided plate (deep moss)</h3>
+            <span class="pcard__price">$45.00</span>
+          </div>
+        </article>
+        <article class="pcard reveal" style="--d:70ms" data-cat="hydration" data-price="26.00"
+          data-name="Glass bottle (gray)" data-order="9">
+          <span class="pcard__cat">hydration</span>
+          <img class="pcard__img" src="../assets/images/product-glass-bottle-gray.png"
+            alt="Glass bottle with a gray silicone sleeve and bamboo lid" loading="lazy">
+          <div class="pcard__meta">
+            <span class="pcard__id">(41)</span>
+            <h3 class="pcard__name">Glass bottle (gray)</h3>
+            <span class="pcard__price">$26.00</span>
+          </div>
+        </article>
+        <article class="pcard reveal" style="--d:140ms" data-cat="daily-rituals" data-price="36.00"
+          data-name="Fitness mat (gray)" data-order="10">
+          <span class="pcard__cat">daily rituals</span>
+          <img class="pcard__img" src="../assets/images/product-fitness-mat-gray.png" alt="Rolled gray fitness mat"
+            loading="lazy">
+          <div class="pcard__meta">
+            <span class="pcard__id">(31)</span>
+            <h3 class="pcard__name">Fitness mat (gray)</h3>
+            <span class="pcard__price">$36.00</span>
+          </div>
+        </article>
+        <article class="pcard reveal" style="--d:210ms" data-cat="daily-rituals" data-price="36.00"
+          data-name="Fitness mat (deep moss)" data-order="11">
+          <span class="pcard__cat">daily rituals</span>
+          <img class="pcard__img" src="../assets/images/product-fitness-mat-deep-moss.png"
+            alt="Rolled deep moss fitness mat" loading="lazy">
+          <div class="pcard__meta">
+            <span class="pcard__id">(30)</span>
+            <h3 class="pcard__name">Fitness mat (deep moss)</h3>
+            <span class="pcard__price">$36.00</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="pshop__more">
+        <button class="btn btn--outline reveal" type="button"
+          data-modal="The Show More button works, but there are no more products yet.">Show More</button>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section faq" id="faq">
+      <div class="faq__left">
+        <div>
+          <p class="label reveal" role="img" aria-label="WEBLOOM"></p>
+          <h2 class="faq__title reveal">Everything you need to know about us</h2>
+        </div>
+        <div class="faq__cta reveal">
+          <p>Not sure where to start?<br>Book a free intro call</p>
+          <button class="btn btn--outline" type="button" data-modal="The Contact Us button works.">Contact Us</button>
+        </div>
+      </div>
+
+      <div class="faq__right">
+        <svg class="infinity" viewBox="0 0 32 16" aria-hidden="true">
+          <path
+            d="M19.3658 0C23.0293 0 26 2.6863 26 6C26 9.31373 23.0293 12 19.3658 12C18.0012 11.9999 16.7149 11.4123 15.6711 10.6834C14.6265 9.95386 13.8129 9.07436 13.3913 8.47111L11.0374 5.18151C9.96578 3.53366 8.79452 2.12925 6.74082 2.12925C4.31825 2.12934 2.35393 3.90546 2.35386 6.0967C2.35386 8.28799 4.31821 10.0641 6.74082 10.0641C8.8244 10.0641 10.5688 8.75038 11.0161 6.98844L11.0212 6.96891L11.0344 6.9523C11.0641 6.91587 11.0987 6.88167 11.141 6.85952C11.1876 6.83515 11.2402 6.82746 11.2932 6.839C11.3405 6.8494 11.3814 6.87386 11.416 6.89956C11.4183 6.90157 11.4222 6.90364 11.4252 6.9064C11.4582 6.93195 11.4925 6.96399 11.5277 6.99919C11.6516 7.11993 11.8534 7.32555 12.0494 7.51978C12.1898 7.65881 12.3271 7.79456 12.429 7.89582C12.48 7.94644 12.5224 7.98861 12.5519 8.01791C12.5665 8.03243 12.5775 8.0443 12.5854 8.05209L12.5965 8.06284C12.6485 8.10723 12.6688 8.16691 12.6757 8.21618C12.6831 8.26946 12.6779 8.32544 12.6696 8.37246C12.6612 8.42017 12.6483 8.46399 12.6381 8.49552L12.6199 8.54827C11.6048 10.6914 9.36723 11.9999 6.63424 12C2.97067 12 1.57172e-05 9.31372 0 6C4.06757e-05 2.68213 2.8681 0.290242 6.52664 0.290086C8.15486 0.336646 9.42542 0.763797 10.467 1.48364C11.5055 2.20147 12.3152 3.20647 13.0391 4.40208L15.5959 8.12632C16.3617 9.2864 17.764 10.0641 19.3658 10.0641C21.7885 10.0641 23.7527 8.28804 23.7527 6.0967C23.7526 3.90541 21.7884 2.12925 19.3658 2.12925C17.3594 2.12937 16.0945 3.46816 15.1574 5.07505L15.1757 5.08579C15.1257 5.15363 15.0916 5.21236 15.0641 5.2616C15.0391 5.30617 15.0119 5.35684 14.9808 5.39248C14.9634 5.41245 14.9408 5.43364 14.9098 5.44815C14.8777 5.46309 14.8433 5.46788 14.8093 5.46671C14.748 5.46454 14.6815 5.44022 14.6114 5.40908L14.5951 5.40225L14.5677 5.37783C14.5583 5.36924 14.5445 5.35665 14.5271 5.34071C14.4918 5.30844 14.4412 5.26202 14.3809 5.20593C14.2603 5.09363 14.0995 4.94119 13.9394 4.78301C13.7797 4.6252 13.6195 4.45918 13.4999 4.32004C13.4404 4.25078 13.3888 4.18603 13.3527 4.13056C13.3347 4.10289 13.319 4.07469 13.3081 4.04851C13.2981 4.02466 13.2871 3.99095 13.2918 3.95572L13.2989 3.91372C13.3193 3.81333 13.3637 3.70228 13.4025 3.6168C13.4252 3.56665 13.4472 3.52209 13.4634 3.4908C13.4714 3.4753 13.4779 3.46238 13.4826 3.45369L13.4918 3.43806C14.6211 1.5239 16.6839 0.000127519 19.3658 0ZM19.3658 0.193391C16.7831 0.193518 14.7833 1.66069 13.6806 3.52987L13.6755 3.53964C13.6713 3.54744 13.6646 3.55861 13.6572 3.57285C13.6421 3.60202 13.6215 3.64349 13.6004 3.69005C13.5582 3.78308 13.5173 3.89031 13.505 3.97233C13.51 3.98429 13.522 4.00959 13.5364 4.03191C13.5657 4.07693 13.6111 4.13513 13.6684 4.20186C13.7827 4.33482 13.9392 4.4955 14.0978 4.65212C14.2558 4.80822 14.4145 4.95872 14.5342 5.07016C14.594 5.12581 14.6444 5.17201 14.6794 5.20397C14.6968 5.21991 14.7106 5.23261 14.72 5.24109C14.772 5.26342 14.8001 5.27162 14.8134 5.27332C14.8266 5.25813 14.8403 5.23333 14.8682 5.18346C14.8699 5.18042 14.8714 5.17692 14.8732 5.17369C14.8845 5.15363 14.8973 5.13144 14.9118 5.10728L14.9006 5.10239C15.8497 3.43528 17.1805 1.93598 19.3658 1.93586C21.9066 1.93586 23.9668 3.79852 23.9669 6.0967C23.9669 8.39493 21.9066 10.2585 19.3658 10.2585C17.6864 10.2584 16.2173 9.44401 15.4143 8.22888L12.8554 4.50269C12.1379 3.3173 11.3428 2.33213 10.3371 1.63699C9.33356 0.943424 8.11114 0.528946 6.52461 0.483477C2.97571 0.484657 0.214212 2.79829 0.214171 6C0.214187 9.20683 3.08885 11.8066 6.63424 11.8066C9.20371 11.8065 11.3052 10.6233 12.3245 8.66938L12.4189 8.4799C12.4216 8.47261 12.4289 8.45381 12.4331 8.44083C12.4417 8.41421 12.4519 8.37834 12.4585 8.3412C12.4651 8.30334 12.4673 8.26818 12.4636 8.2406C12.4595 8.2119 12.4502 8.20414 12.4493 8.20348L12.427 8.182C12.4192 8.17419 12.408 8.16225 12.3935 8.14781C12.3641 8.11858 12.3215 8.07716 12.2707 8.0267C12.2511 8.00723 12.2297 7.986 12.2078 7.96419C12.1155 7.87254 12.0044 7.76192 11.8911 7.64968C11.6266 7.38773 11.3535 7.11908 11.278 7.04802C11.2617 7.03618 11.2518 7.03054 11.2465 7.02849C11.2414 7.03172 11.2322 7.03939 11.2191 7.05388C10.7409 8.89047 8.91743 10.2585 6.74082 10.2585C4.20003 10.2584 2.1407 8.39488 2.1407 6.0967C2.14078 3.79857 4.20007 1.93595 6.74082 1.93586C8.92519 1.93586 10.1496 3.43513 11.2171 5.07602L13.571 8.3666C13.9796 8.95138 14.7777 9.81473 15.802 10.53C16.827 11.2459 18.0677 11.8065 19.3658 11.8066C22.9112 11.8066 25.7858 9.20683 25.7858 6C25.7858 2.79319 22.9111 0.193391 19.3658 0.193391Z"
+            fill-rule="evenodd" clip-rule="evenodd" fill="#8F8F9B" />
+          <path
+            d="M19.3658 0.193391C22.9111 0.193391 25.7858 2.79319 25.7858 6C25.7858 9.20683 22.9112 11.8066 19.3658 11.8066C18.0677 11.8065 16.827 11.2459 15.802 10.53C14.7777 9.81473 13.9796 8.95138 13.571 8.3666L11.2171 5.07602C10.1496 3.43513 8.92519 1.93586 6.74082 1.93586C4.20007 1.93595 2.14078 3.79857 2.1407 6.0967C2.1407 8.39488 4.20003 10.2584 6.74082 10.2585C8.91743 10.2585 10.7409 8.89047 11.2191 7.05388C11.2322 7.03939 11.2414 7.03172 11.2465 7.02849C11.2518 7.03054 11.2617 7.03618 11.278 7.04802C11.3535 7.11908 11.6266 7.38773 11.8911 7.64968C12.0044 7.76192 12.1155 7.87254 12.2078 7.96419L12.2707 8.0267L12.3935 8.14781C12.408 8.16225 12.4192 8.17419 12.427 8.182L12.4493 8.20348C12.4502 8.20414 12.4595 8.2119 12.4636 8.2406C12.4673 8.26818 12.4651 8.30334 12.4585 8.3412C12.4519 8.37834 12.4417 8.41421 12.4331 8.44083C12.4289 8.45381 12.4216 8.47261 12.4189 8.4799L12.3245 8.66938C11.3052 10.6233 9.20371 11.8065 6.63424 11.8066C3.08885 11.8066 0.214187 9.20683 0.214171 6C0.214212 2.79829 2.97571 0.484657 6.52461 0.483477C8.11114 0.528946 9.33356 0.943424 10.3371 1.63699C11.3428 2.33213 12.1379 3.3173 12.8554 4.50269L15.4143 8.22888C16.2173 9.44401 17.6864 10.2584 19.3658 10.2585C21.9066 10.2585 23.9669 8.39493 23.9669 6.0967C23.9668 3.79852 21.9066 1.93586 19.3658 1.93586C17.1805 1.93598 15.8497 3.43528 14.9006 5.10239L14.9118 5.10728C14.8973 5.13144 14.8845 5.15363 14.8732 5.17369L14.8682 5.18346C14.8403 5.23333 14.8266 5.25813 14.8134 5.27332C14.8001 5.27162 14.772 5.26342 14.72 5.24109C14.7106 5.23261 14.6968 5.21991 14.6794 5.20397C14.6444 5.17201 14.594 5.12581 14.5342 5.07016C14.4145 4.95872 14.2558 4.80822 14.0978 4.65212C13.9392 4.4955 13.7827 4.33482 13.6684 4.20186C13.6111 4.13513 13.5657 4.07693 13.5364 4.03191C13.522 4.00959 13.51 3.98429 13.505 3.97233C13.5173 3.89031 13.5582 3.78308 13.6004 3.69005C13.6215 3.64349 13.6421 3.60202 13.6572 3.57285C13.6646 3.55861 13.6713 3.54744 13.6755 3.53964L13.6806 3.52987C14.7833 1.66069 16.7831 0.193518 19.3658 0.193391Z"
+            fill="#8F8F9B" />
+        </svg>
+
+        <div class="acc" id="acc">
+          <div class="acc__item is-open">
+            <button class="acc__q" type="button" aria-expanded="true"><span>How does WEBLOOM work?</span><svg
+                viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg></button>
+            <div class="acc__a">
+              <div class="acc__inner">
+                <p>It takes four simple steps: a call, blood work, personal plan and check-ins. Our doctors and
+                  nutritionists will help you.</p>
+              </div>
+            </div>
+          </div>
+          <div class="acc__item">
+            <button class="acc__q" type="button" aria-expanded="false"><span>Who creates my meal plan?</span><svg
+                viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg></button>
+            <div class="acc__a">
+              <div class="acc__inner">
+                <p>A certified nutritionist builds your plan around your goals and blood work, and our doctors review it
+                  before you start.</p>
+              </div>
+            </div>
+          </div>
+          <div class="acc__item">
+            <button class="acc__q" type="button" aria-expanded="false"><span>Can I order a home blood test?</span><svg
+                viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg></button>
+            <div class="acc__a">
+              <div class="acc__inner">
+                <p>Yes, we send a simple home kit to your door. Take the sample, post it back, and we share your results
+                  within a few days.</p>
+              </div>
+            </div>
+          </div>
+          <div class="acc__item">
+            <button class="acc__q" type="button" aria-expanded="false"><span>How long until I see changes?</span><svg
+                viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg></button>
+            <div class="acc__a">
+              <div class="acc__inner">
+                <p>Most clients feel more energy in two to three weeks. Changes in skin, sleep and focus usually follow
+                  by the second month.</p>
+              </div>
+            </div>
+          </div>
+          <div class="acc__item">
+            <button class="acc__q" type="button" aria-expanded="false"><span>Are your nutritionists
+                certified?</span><svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg></button>
+            <div class="acc__a">
+              <div class="acc__inner">
+                <p>Yes, every nutritionist is fully certified, highly experienced, and works closely with our doctors to
+                  keep your plan safe.</p>
+              </div>
+            </div>
+          </div>
+          <div class="acc__item">
+            <button class="acc__q" type="button" aria-expanded="false"><span>Do I need to count calories?</span><svg
+                viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg></button>
+            <div class="acc__a">
+              <div class="acc__inner">
+                <p>No, there is no calorie counting. Your plan gives you simple meals and portions, so you can enjoy
+                  food without numbers.</p>
+              </div>
+            </div>
+          </div>
+          <div class="acc__item">
+            <button class="acc__q" type="button" aria-expanded="false"><span>Can I cancel anytime?</span><svg
+                viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg></button>
+            <div class="acc__a">
+              <div class="acc__inner">
+                <p>Yes, you can cancel at any time in your account or by writing to us. There are no hidden fees and no
+                  long contracts.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA + FOOTER ============ -->
+    <section class="cta" id="contacts">
+      <img class="cta__bg" src="../assets/images/blurred-green-hills-background.png" alt="">
+
+      <div class="cta__content">
+        <h2 class="cta__title reveal">Ready to start your personal nutrition longevity <img
+            class="inline-img inline-img--pill" src="../assets/images/inline-moss-pill.png" alt=""> journey today?</h2>
+        <p class="cta__p reveal">Book a short call, and our doctors and nutritionists will turn your blood work into a
+          personal meal plan with regular consultations for you.</p>
+        <button class="btn btn--white reveal" type="button" data-modal="The Contact Us button works.">Contact
+          Us</button>
+      </div>
+
+      <footer class="footer glass glass--dark">
+        <div class="footer__top">
+          <span>© 2026 WEBLOOM</span>
+          <i class="footer__line"></i>
+          <span>All rights reserved</span>
+        </div>
+        <nav class="footer__nav" aria-label="Footer">
+          <a href="../index.html">Home</a>
+          <a href="../index.html#about">About</a>
+          <a href="index.html">Products</a>
+          <button type="button" data-modal="The Contact Us button works.">Contacts</button>
+        </nav>
+        <img class="footer__logo" src="../assets/logo.svg" alt="">
+      </footer>
+    </section>
+  </main>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/products.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WEBLOOM — Longevity nutrition studio</title>
+  <meta name="description"
+    content="WEBLOOM is a longevity nutrition studio. Personal meal plans built from your blood work, guided by doctors and nutritionists.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Epilogue:wght@300;400;500;600&family=Inter:wght@400;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body id="top">
+
+  <!-- ============ HEADER ============ -->
+  <header class="nav" id="nav">
+    <a class="nav__logo" href="#top" aria-label="WEBLOOM — back to top">
+      <img src="assets/logo.svg" alt="WEBLOOM">
+    </a>
+
+    <nav class="nav__pill" id="navMenu" aria-label="Main">
+      <a href="#top">Home</a>
+      <a href="products/index.html">Products</a>
+      <a href="#about">About</a>
+      <button class="nav__signin nav__signin--mobile" type="button"
+        data-modal="The Sign In button works, but this page does not exist yet.">Sign In</button>
+    </nav>
+
+    <button class="btn btn--white nav__signin nav__signin--desktop" type="button"
+      data-modal="The Sign In button works, but this page does not exist yet.">Sign In</button>
+
+    <button class="nav__burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false"
+      aria-controls="navMenu">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero">
+      <img class="hero__img" src="assets/images/hero-woman-lying-on-moss-forest.png"
+        alt="Woman lying on moss in a birch forest">
+      <div class="hero__shade"></div>
+
+      <div class="hero__content">
+        <h1 class="hero__title reveal">Transform your<br>body and spirit</h1>
+
+        <div class="hero__side reveal" style="--d:120ms">
+          <p>BLOOMWELL is a longevity nutrition studio. Our doctors and nutritionists turn your blood work and daily
+            habits into a personal meal plan built around you and your goals, then guide you step by step with regular
+            follow-up consultations, so you feel more energy and focus, see clearer, glowing skin and gain more healthy
+            years.</p>
+          <div class="hero__btns">
+            <a class="btn btn--white" href="#about">Read More</a>
+            <a class="btn btn--glass" href="products/index.html">View Products</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT / INTRO ============ -->
+    <section class="section intro" id="about">
+      <div class="offset">
+        <div class="label reveal" role="img" aria-label="WEBLOOM"></div>
+        <h2 class="headline reveal">
+          Longevity nutrition built around your unique body and daily routines, <span class="muted">guided by
+            experienced experts, and designed to support the way you live every day.</span>
+        </h2>
+
+        <div class="trio">
+          <figure class="trio__item reveal" style="--d:0ms"><img src="assets/images/salad-bowl-top-view.png"
+              alt="Fresh salad bowl, top view"></figure>
+          <figure class="trio__item reveal" style="--d:100ms"><img src="assets/images/green-juice-bottle-in-hand.png"
+              alt="Hand holding a green juice bottle"></figure>
+          <figure class="trio__item reveal" style="--d:200ms"><img src="assets/images/green-kettlebell-3kg.png"
+              alt="Green 3 kg kettlebell"></figure>
+        </div>
+      </div>
+
+      <div class="offset intro__second">
+        <h2 class="headline reveal">
+          Nutrition is the foundation <img class="inline-img" src="assets/images/inline-avocado-circle.png" alt=""> for
+          lasting health, real strength <img class="inline-img" src="assets/images/inline-yellow-flowers-circle.png"
+            alt="">, and inner balance <img class="inline-img" src="assets/images/inline-moss-leaf-circle.png" alt="">
+          in everyday life.
+        </h2>
+        <button class="btn btn--outline reveal" type="button"
+          data-modal="The Read More button works, but this page does not exist yet.">Read More</button>
+      </div>
+
+      <!-- Cards with blur "glass" components -->
+      <div class="cards">
+        <article class="card card--strategy reveal" style="--d:0ms">
+          <img class="card__img" src="assets/images/capsules-with-greens-on-moss.png" alt="">
+          <div class="card__text">
+            <h3>Personal strategy</h3>
+            <p>Transform your wellness journey with a science-backed approach to your personalized health care</p>
+          </div>
+          <div class="glass glass--green glass--gauge">
+            <span class="glass__label">DIGESTIVE COMFORT</span>
+            <div class="gauge" data-gauge="92">
+              <svg viewBox="0 0 122 64" aria-hidden="true">
+                <path class="gauge__track" d="M3 61C3 28.9675 28.9675 3 61 3C93.0325 3 119 28.9675 119 61"
+                  pathLength="100" />
+                <path class="gauge__bar" d="M3 61C3 28.9675 28.9675 3 61 3C93.0325 3 119 28.9675 119 61"
+                  pathLength="100" />
+              </svg>
+              <div class="gauge__value"><b data-count="96">96</b>%<small>comfort</small></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card card--meal reveal" style="--d:100ms">
+          <img class="card__img" src="assets/images/avocado-and-spinach-flatlay.png" alt="">
+          <div class="card__text">
+            <h3>Custom meal plan</h3>
+            <p>Receive your meal plan crafted for your personal taste and preferences</p>
+          </div>
+          <div class="glass glass--green glass--gauge">
+            <span class="glass__label">DAILY ENERGY</span>
+            <div class="gauge" data-gauge="88">
+              <svg viewBox="0 0 122 64" aria-hidden="true">
+                <path class="gauge__track" d="M3 61C3 28.9675 28.9675 3 61 3C93.0325 3 119 28.9675 119 61"
+                  pathLength="100" />
+                <path class="gauge__bar" d="M3 61C3 28.9675 28.9675 3 61 3C93.0325 3 119 28.9675 119 61"
+                  pathLength="100" />
+              </svg>
+              <div class="gauge__value"><b data-count="92">92</b>%<small>energy</small></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card card--workout reveal" style="--d:200ms">
+          <img class="card__img" src="assets/images/woman-workout-with-dumbbell-by-sea.png" alt="" width=1068>
+          <div class="card__text">
+            <h3>Daily workout guide</h3>
+            <p>Step-by-step guidance to build functional strength, improve flexibility, and naturally accelerate your
+              metabolic recovery</p>
+          </div>
+          <div class="glass glass--light glass--metrics">
+            <span class="glass__label">BODY METRICS</span>
+            <div class="metrics">
+              <div class="metric" style="--h:12">
+                <div class="metric__num"><b data-count="12">12</b>%</div>
+                <div class="metric__name">exhaustion</div>
+                <i class="metric__baro metric__bar"></i>
+              </div>
+              <div class="metric" style="--h:35">
+                <div class="metric__num"><b data-count="35">35</b>%</div>
+                <div class="metric__name">body<br>aches</div>
+                <i class="metric__bart metric__bar"></i>
+              </div>
+              <div class="metric" style="--h:62">
+                <div class="metric__num"><b data-count="62">62</b>%</div>
+                <div class="metric__name">metabolic<br>speed</div>
+                <i class="metric__barr metric__bar"></i>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ FULL-BLEED PHOTO ============ -->
+    <section class="photo" id="fresh">
+      <img class="photo__img" src="assets/images/hands-holding-green-sprout.png" alt="Hands holding a green sprout">
+      <div class="photo__shade"></div>
+      <div class="photo__top">
+        <a href="#top" aria-label="WEBLOOM — back to top"><img class="photo__logo" src="assets/logo.svg" alt="WEBLOOM">
+        </a>
+        <svg class="infinity" viewBox="0 0 32 16" aria-hidden="true">
+          <path
+            d="M19.3658 0C23.0293 0 26 2.6863 26 6C26 9.31373 23.0293 12 19.3658 12C18.0012 11.9999 16.7149 11.4123 15.6711 10.6834C14.6265 9.95386 13.8129 9.07436 13.3913 8.47111L11.0374 5.18151C9.96578 3.53366 8.79452 2.12925 6.74082 2.12925C4.31825 2.12934 2.35393 3.90546 2.35386 6.0967C2.35386 8.28799 4.31821 10.0641 6.74082 10.0641C8.8244 10.0641 10.5688 8.75038 11.0161 6.98844L11.0212 6.96891L11.0344 6.9523C11.0641 6.91587 11.0987 6.88167 11.141 6.85952C11.1876 6.83515 11.2402 6.82746 11.2932 6.839C11.3405 6.8494 11.3814 6.87386 11.416 6.89956C11.4183 6.90157 11.4222 6.90364 11.4252 6.9064C11.4582 6.93195 11.4925 6.96399 11.5277 6.99919C11.6516 7.11993 11.8534 7.32555 12.0494 7.51978C12.1898 7.65881 12.3271 7.79456 12.429 7.89582C12.48 7.94644 12.5224 7.98861 12.5519 8.01791C12.5665 8.03243 12.5775 8.0443 12.5854 8.05209L12.5965 8.06284C12.6485 8.10723 12.6688 8.16691 12.6757 8.21618C12.6831 8.26946 12.6779 8.32544 12.6696 8.37246C12.6612 8.42017 12.6483 8.46399 12.6381 8.49552L12.6199 8.54827C11.6048 10.6914 9.36723 11.9999 6.63424 12C2.97067 12 1.57172e-05 9.31372 0 6C4.06757e-05 2.68213 2.8681 0.290242 6.52664 0.290086C8.15486 0.336646 9.42542 0.763797 10.467 1.48364C11.5055 2.20147 12.3152 3.20647 13.0391 4.40208L15.5959 8.12632C16.3617 9.2864 17.764 10.0641 19.3658 10.0641C21.7885 10.0641 23.7527 8.28804 23.7527 6.0967C23.7526 3.90541 21.7884 2.12925 19.3658 2.12925C17.3594 2.12937 16.0945 3.46816 15.1574 5.07505L15.1757 5.08579C15.1257 5.15363 15.0916 5.21236 15.0641 5.2616C15.0391 5.30617 15.0119 5.35684 14.9808 5.39248C14.9634 5.41245 14.9408 5.43364 14.9098 5.44815C14.8777 5.46309 14.8433 5.46788 14.8093 5.46671C14.748 5.46454 14.6815 5.44022 14.6114 5.40908L14.5951 5.40225L14.5677 5.37783C14.5583 5.36924 14.5445 5.35665 14.5271 5.34071C14.4918 5.30844 14.4412 5.26202 14.3809 5.20593C14.2603 5.09363 14.0995 4.94119 13.9394 4.78301C13.7797 4.6252 13.6195 4.45918 13.4999 4.32004C13.4404 4.25078 13.3888 4.18603 13.3527 4.13056C13.3347 4.10289 13.319 4.07469 13.3081 4.04851C13.2981 4.02466 13.2871 3.99095 13.2918 3.95572L13.2989 3.91372C13.3193 3.81333 13.3637 3.70228 13.4025 3.6168C13.4252 3.56665 13.4472 3.52209 13.4634 3.4908C13.4714 3.4753 13.4779 3.46238 13.4826 3.45369L13.4918 3.43806C14.6211 1.5239 16.6839 0.000127519 19.3658 0ZM19.3658 0.193391C16.7831 0.193518 14.7833 1.66069 13.6806 3.52987L13.6755 3.53964C13.6713 3.54744 13.6646 3.55861 13.6572 3.57285C13.6421 3.60202 13.6215 3.64349 13.6004 3.69005C13.5582 3.78308 13.5173 3.89031 13.505 3.97233C13.51 3.98429 13.522 4.00959 13.5364 4.03191C13.5657 4.07693 13.6111 4.13513 13.6684 4.20186C13.7827 4.33482 13.9392 4.4955 14.0978 4.65212C14.2558 4.80822 14.4145 4.95872 14.5342 5.07016C14.594 5.12581 14.6444 5.17201 14.6794 5.20397C14.6968 5.21991 14.7106 5.23261 14.72 5.24109C14.772 5.26342 14.8001 5.27162 14.8134 5.27332C14.8266 5.25813 14.8403 5.23333 14.8682 5.18346C14.8699 5.18042 14.8714 5.17692 14.8732 5.17369C14.8845 5.15363 14.8973 5.13144 14.9118 5.10728L14.9006 5.10239C15.8497 3.43528 17.1805 1.93598 19.3658 1.93586C21.9066 1.93586 23.9668 3.79852 23.9669 6.0967C23.9669 8.39493 21.9066 10.2585 19.3658 10.2585C17.6864 10.2584 16.2173 9.44401 15.4143 8.22888L12.8554 4.50269C12.1379 3.3173 11.3428 2.33213 10.3371 1.63699C9.33356 0.943424 8.11114 0.528946 6.52461 0.483477C2.97571 0.484657 0.214212 2.79829 0.214171 6C0.214187 9.20683 3.08885 11.8066 6.63424 11.8066C9.20371 11.8065 11.3052 10.6233 12.3245 8.66938L12.4189 8.4799C12.4216 8.47261 12.4289 8.45381 12.4331 8.44083C12.4417 8.41421 12.4519 8.37834 12.4585 8.3412C12.4651 8.30334 12.4673 8.26818 12.4636 8.2406C12.4595 8.2119 12.4502 8.20414 12.4493 8.20348L12.427 8.182C12.4192 8.17419 12.408 8.16225 12.3935 8.14781C12.3641 8.11858 12.3215 8.07716 12.2707 8.0267C12.2511 8.00723 12.2297 7.986 12.2078 7.96419C12.1155 7.87254 12.0044 7.76192 11.8911 7.64968C11.6266 7.38773 11.3535 7.11908 11.278 7.04802C11.2617 7.03618 11.2518 7.03054 11.2465 7.02849C11.2414 7.03172 11.2322 7.03939 11.2191 7.05388C10.7409 8.89047 8.91743 10.2585 6.74082 10.2585C4.20003 10.2584 2.1407 8.39488 2.1407 6.0967C2.14078 3.79857 4.20007 1.93595 6.74082 1.93586C8.92519 1.93586 10.1496 3.43513 11.2171 5.07602L13.571 8.3666C13.9796 8.95138 14.7777 9.81473 15.802 10.53C16.827 11.2459 18.0677 11.8065 19.3658 11.8066C22.9112 11.8066 25.7858 9.20683 25.7858 6C25.7858 2.79319 22.9111 0.193391 19.3658 0.193391Z"
+            fill-rule="evenodd" clip-rule="evenodd" fill="#EFF2F7" />
+          <path
+            d="M19.3658 0.193391C22.9111 0.193391 25.7858 2.79319 25.7858 6C25.7858 9.20683 22.9112 11.8066 19.3658 11.8066C18.0677 11.8065 16.827 11.2459 15.802 10.53C14.7777 9.81473 13.9796 8.95138 13.571 8.3666L11.2171 5.07602C10.1496 3.43513 8.92519 1.93586 6.74082 1.93586C4.20007 1.93595 2.14078 3.79857 2.1407 6.0967C2.1407 8.39488 4.20003 10.2584 6.74082 10.2585C8.91743 10.2585 10.7409 8.89047 11.2191 7.05388C11.2322 7.03939 11.2414 7.03172 11.2465 7.02849C11.2518 7.03054 11.2617 7.03618 11.278 7.04802C11.3535 7.11908 11.6266 7.38773 11.8911 7.64968C12.0044 7.76192 12.1155 7.87254 12.2078 7.96419L12.2707 8.0267L12.3935 8.14781C12.408 8.16225 12.4192 8.17419 12.427 8.182L12.4493 8.20348C12.4502 8.20414 12.4595 8.2119 12.4636 8.2406C12.4673 8.26818 12.4651 8.30334 12.4585 8.3412C12.4519 8.37834 12.4417 8.41421 12.4331 8.44083C12.4289 8.45381 12.4216 8.47261 12.4189 8.4799L12.3245 8.66938C11.3052 10.6233 9.20371 11.8065 6.63424 11.8066C3.08885 11.8066 0.214187 9.20683 0.214171 6C0.214212 2.79829 2.97571 0.484657 6.52461 0.483477C8.11114 0.528946 9.33356 0.943424 10.3371 1.63699C11.3428 2.33213 12.1379 3.3173 12.8554 4.50269L15.4143 8.22888C16.2173 9.44401 17.6864 10.2584 19.3658 10.2585C21.9066 10.2585 23.9669 8.39493 23.9669 6.0967C23.9668 3.79852 21.9066 1.93586 19.3658 1.93586C17.1805 1.93598 15.8497 3.43528 14.9006 5.10239L14.9118 5.10728C14.8973 5.13144 14.8845 5.15363 14.8732 5.17369L14.8682 5.18346C14.8403 5.23333 14.8266 5.25813 14.8134 5.27332C14.8001 5.27162 14.772 5.26342 14.72 5.24109C14.7106 5.23261 14.6968 5.21991 14.6794 5.20397C14.6444 5.17201 14.594 5.12581 14.5342 5.07016C14.4145 4.95872 14.2558 4.80822 14.0978 4.65212C13.9392 4.4955 13.7827 4.33482 13.6684 4.20186C13.6111 4.13513 13.5657 4.07693 13.5364 4.03191C13.522 4.00959 13.51 3.98429 13.505 3.97233C13.5173 3.89031 13.5582 3.78308 13.6004 3.69005C13.6215 3.64349 13.6421 3.60202 13.6572 3.57285C13.6646 3.55861 13.6713 3.54744 13.6755 3.53964L13.6806 3.52987C14.7833 1.66069 16.7831 0.193518 19.3658 0.193391Z"
+            fill="#EFF2F7" />
+        </svg>
+      </div>
+      <div class="photo__bottom">
+        <h2 class="photo__title reveal">Freshness that renews<br>your natural health core</h2>
+        <p class="photo__text reveal" style="--d:120ms">Build a healthier lifestyle that grows with you.<br>Small daily
+          steps leading to deep transformation.</p>
+      </div>
+    </section>
+
+    <!-- ============ TOOLS FOR BALANCE ============ -->
+    <section class="section tools">
+      <div class="tools__grid">
+        <figure class="tools__img reveal"><img src="assets/images/water-bottle-by-mossy-waterfall.png"
+            alt="Green water bottle on moss by a waterfall"></figure>
+        <div class="tools__card reveal" style="--d:120ms">
+          <div>
+            <p class="label reveal"><img src="assets/images/logo.svg" alt="Webloom Logo"></p>
+            <h2 class="tools__title">Tools for balance</h2>
+            <p class="tools__p firstch">Fitness bands, dumbbells and bottles that make every workout feel even easier
+              and more
+              fun, chosen by our studio experts.</p>
+            <p class="tools__p">Designed to support your active lifestyle all year round, at home, outdoors or at the
+              gym. Pick your favorites and keep your energy and motivation high. Small daily steps lead to big changes.
+            </p>
+          </div>
+          <a class="btn btn--outline" href="products/index.html">View Products</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="section reviews">
+      <div class="offset reviews__head">
+        <p class="label reveal"><img src="assets/images/logo.svg" alt="Webloom Logo"></p>
+        <h2 class="headline headline--md reveal">Loved by our clients. See how our personal plans bring more energy,
+          focus and confidence every day.</h2>
+      </div>
+
+      <div class="reviews__grid">
+        <figure class="reviews__portrait reveal">
+          <img src="assets/images/woman-portrait-birch-forest.png" alt="Portrait of a smiling client in a birch forest">
+          <figcaption class="glass glass--warm quote">
+            <div class="stars" aria-label="5 out of 5 stars"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"
+                xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M5.69255 4.81412L8.58936 0.731765C8.7656 0.479216 8.97516 0.294118 9.21804 0.176471C9.46092 0.0588236 9.72046 0 9.99667 0C10.2729 0 10.5324 0.0588236 10.7753 0.176471C11.0182 0.294118 11.2277 0.478824 11.404 0.730588L14.3008 4.81412L18.766 6.42353C19.1614 6.56471 19.4657 6.80196 19.679 7.13529C19.893 7.46941 20 7.83804 20 8.24118C20 8.42706 19.9741 8.61176 19.9222 8.79529C19.8704 8.97882 19.786 9.1549 19.669 9.32353L16.7422 13.5271L16.8533 18.0329C16.8718 18.5867 16.6992 19.0529 16.3357 19.4318C15.9721 19.8106 15.5489 20 15.0661 20L14.5618 19.9341L9.99667 18.5094L5.43152 19.9341C5.3397 19.9733 5.25084 19.9941 5.16494 19.9965C5.07831 19.9988 4.99907 20 4.92725 20C4.43482 20 4.00903 19.8106 3.64989 19.4318C3.29075 19.0529 3.12081 18.5871 3.14006 18.0341L3.25114 13.4976L0.331001 9.32353C0.213262 9.15333 0.128476 8.97569 0.0766411 8.79059C0.025547 8.60549 0 8.42039 0 8.23529C0 7.83843 0.109963 7.46902 0.32989 7.12706C0.549076 6.78588 0.855641 6.54353 1.24958 6.4L5.69255 4.81412Z"
+                  fill="#EFF2F7" />
+              </svg>
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M5.69255 4.81412L8.58936 0.731765C8.7656 0.479216 8.97516 0.294118 9.21804 0.176471C9.46092 0.0588236 9.72046 0 9.99667 0C10.2729 0 10.5324 0.0588236 10.7753 0.176471C11.0182 0.294118 11.2277 0.478824 11.404 0.730588L14.3008 4.81412L18.766 6.42353C19.1614 6.56471 19.4657 6.80196 19.679 7.13529C19.893 7.46941 20 7.83804 20 8.24118C20 8.42706 19.9741 8.61176 19.9222 8.79529C19.8704 8.97882 19.786 9.1549 19.669 9.32353L16.7422 13.5271L16.8533 18.0329C16.8718 18.5867 16.6992 19.0529 16.3357 19.4318C15.9721 19.8106 15.5489 20 15.0661 20L14.5618 19.9341L9.99667 18.5094L5.43152 19.9341C5.3397 19.9733 5.25084 19.9941 5.16494 19.9965C5.07831 19.9988 4.99907 20 4.92725 20C4.43482 20 4.00903 19.8106 3.64989 19.4318C3.29075 19.0529 3.12081 18.5871 3.14006 18.0341L3.25114 13.4976L0.331001 9.32353C0.213262 9.15333 0.128476 8.97569 0.0766411 8.79059C0.025547 8.60549 0 8.42039 0 8.23529C0 7.83843 0.109963 7.46902 0.32989 7.12706C0.549076 6.78588 0.855641 6.54353 1.24958 6.4L5.69255 4.81412Z"
+                  fill="#EFF2F7" />
+              </svg>
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M5.69255 4.81412L8.58936 0.731765C8.7656 0.479216 8.97516 0.294118 9.21804 0.176471C9.46092 0.0588236 9.72046 0 9.99667 0C10.2729 0 10.5324 0.0588236 10.7753 0.176471C11.0182 0.294118 11.2277 0.478824 11.404 0.730588L14.3008 4.81412L18.766 6.42353C19.1614 6.56471 19.4657 6.80196 19.679 7.13529C19.893 7.46941 20 7.83804 20 8.24118C20 8.42706 19.9741 8.61176 19.9222 8.79529C19.8704 8.97882 19.786 9.1549 19.669 9.32353L16.7422 13.5271L16.8533 18.0329C16.8718 18.5867 16.6992 19.0529 16.3357 19.4318C15.9721 19.8106 15.5489 20 15.0661 20L14.5618 19.9341L9.99667 18.5094L5.43152 19.9341C5.3397 19.9733 5.25084 19.9941 5.16494 19.9965C5.07831 19.9988 4.99907 20 4.92725 20C4.43482 20 4.00903 19.8106 3.64989 19.4318C3.29075 19.0529 3.12081 18.5871 3.14006 18.0341L3.25114 13.4976L0.331001 9.32353C0.213262 9.15333 0.128476 8.97569 0.0766411 8.79059C0.025547 8.60549 0 8.42039 0 8.23529C0 7.83843 0.109963 7.46902 0.32989 7.12706C0.549076 6.78588 0.855641 6.54353 1.24958 6.4L5.69255 4.81412Z"
+                  fill="#EFF2F7" />
+              </svg>
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M5.69255 4.81412L8.58936 0.731765C8.7656 0.479216 8.97516 0.294118 9.21804 0.176471C9.46092 0.0588236 9.72046 0 9.99667 0C10.2729 0 10.5324 0.0588236 10.7753 0.176471C11.0182 0.294118 11.2277 0.478824 11.404 0.730588L14.3008 4.81412L18.766 6.42353C19.1614 6.56471 19.4657 6.80196 19.679 7.13529C19.893 7.46941 20 7.83804 20 8.24118C20 8.42706 19.9741 8.61176 19.9222 8.79529C19.8704 8.97882 19.786 9.1549 19.669 9.32353L16.7422 13.5271L16.8533 18.0329C16.8718 18.5867 16.6992 19.0529 16.3357 19.4318C15.9721 19.8106 15.5489 20 15.0661 20L14.5618 19.9341L9.99667 18.5094L5.43152 19.9341C5.3397 19.9733 5.25084 19.9941 5.16494 19.9965C5.07831 19.9988 4.99907 20 4.92725 20C4.43482 20 4.00903 19.8106 3.64989 19.4318C3.29075 19.0529 3.12081 18.5871 3.14006 18.0341L3.25114 13.4976L0.331001 9.32353C0.213262 9.15333 0.128476 8.97569 0.0766411 8.79059C0.025547 8.60549 0 8.42039 0 8.23529C0 7.83843 0.109963 7.46902 0.32989 7.12706C0.549076 6.78588 0.855641 6.54353 1.24958 6.4L5.69255 4.81412Z"
+                  fill="#EFF2F7" />
+              </svg>
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M5.69255 4.81412L8.58936 0.731765C8.7656 0.479216 8.97516 0.294118 9.21804 0.176471C9.46092 0.0588236 9.72046 0 9.99667 0C10.2729 0 10.5324 0.0588236 10.7753 0.176471C11.0182 0.294118 11.2277 0.478824 11.404 0.730588L14.3008 4.81412L18.766 6.42353C19.1614 6.56471 19.4657 6.80196 19.679 7.13529C19.893 7.46941 20 7.83804 20 8.24118C20 8.42706 19.9741 8.61176 19.9222 8.79529C19.8704 8.97882 19.786 9.1549 19.669 9.32353L16.7422 13.5271L16.8533 18.0329C16.8718 18.5867 16.6992 19.0529 16.3357 19.4318C15.9721 19.8106 15.5489 20 15.0661 20L14.5618 19.9341L9.99667 18.5094L5.43152 19.9341C5.3397 19.9733 5.25084 19.9941 5.16494 19.9965C5.07831 19.9988 4.99907 20 4.92725 20C4.43482 20 4.00903 19.8106 3.64989 19.4318C3.29075 19.0529 3.12081 18.5871 3.14006 18.0341L3.25114 13.4976L0.331001 9.32353C0.213262 9.15333 0.128476 8.97569 0.0766411 8.79059C0.025547 8.60549 0 8.42039 0 8.23529C0 7.83843 0.109963 7.46902 0.32989 7.12706C0.549076 6.78588 0.855641 6.54353 1.24958 6.4L5.69255 4.81412Z"
+                  fill="#EFF2F7" />
+              </svg>
+            </div>
+            <p>“Regular check-ins keep me on track without any <br>stress. My nutritionist adjusts the plan as my life
+              is<br>
+              busy, and that support really helps me stay confident.”</p>
+            <span>MAYA COLLINS</span>
+          </figcaption>
+        </figure>
+
+        <div>
+          <figure class="reviews__phone reveal" style="--d:100ms">
+            <img src="assets/images/phone-mockup-testimonials.png" alt="Phone showing client testimonials">
+          </figure>
+          <figure class="reviews__yoga reveal" style="--d:200ms">
+            <img src="assets/images/yoga-mat-and-green-dumbbells.png" alt="Green yoga mat and dumbbells">
+          </figure>
+        </div>
+    </section>
+    </div>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section faq" id="faq">
+      <div class="faq__left">
+        <div>
+          <p class="label reveal">WEBLOOM</p>
+          <h2 class="faq__title reveal">Everything you need to know about us</h2>
+        </div>
+        <div class="faq__cta reveal">
+          <p>Not sure where to start?<br>Book a free intro call</p>
+          <button class="btn btn--outline" type="button" data-modal="The Contact Us button works.">Contact Us</button>
+        </div>
+      </div>
+
+      <div class="faq__right">
+        <svg class="infinity" viewBox="0 0 32 16" aria-hidden="true">
+          <path
+            d="M19.3658 0C23.0293 0 26 2.6863 26 6C26 9.31373 23.0293 12 19.3658 12C18.0012 11.9999 16.7149 11.4123 15.6711 10.6834C14.6265 9.95386 13.8129 9.07436 13.3913 8.47111L11.0374 5.18151C9.96578 3.53366 8.79452 2.12925 6.74082 2.12925C4.31825 2.12934 2.35393 3.90546 2.35386 6.0967C2.35386 8.28799 4.31821 10.0641 6.74082 10.0641C8.8244 10.0641 10.5688 8.75038 11.0161 6.98844L11.0212 6.96891L11.0344 6.9523C11.0641 6.91587 11.0987 6.88167 11.141 6.85952C11.1876 6.83515 11.2402 6.82746 11.2932 6.839C11.3405 6.8494 11.3814 6.87386 11.416 6.89956C11.4183 6.90157 11.4222 6.90364 11.4252 6.9064C11.4582 6.93195 11.4925 6.96399 11.5277 6.99919C11.6516 7.11993 11.8534 7.32555 12.0494 7.51978C12.1898 7.65881 12.3271 7.79456 12.429 7.89582C12.48 7.94644 12.5224 7.98861 12.5519 8.01791C12.5665 8.03243 12.5775 8.0443 12.5854 8.05209L12.5965 8.06284C12.6485 8.10723 12.6688 8.16691 12.6757 8.21618C12.6831 8.26946 12.6779 8.32544 12.6696 8.37246C12.6612 8.42017 12.6483 8.46399 12.6381 8.49552L12.6199 8.54827C11.6048 10.6914 9.36723 11.9999 6.63424 12C2.97067 12 1.57172e-05 9.31372 0 6C4.06757e-05 2.68213 2.8681 0.290242 6.52664 0.290086C8.15486 0.336646 9.42542 0.763797 10.467 1.48364C11.5055 2.20147 12.3152 3.20647 13.0391 4.40208L15.5959 8.12632C16.3617 9.2864 17.764 10.0641 19.3658 10.0641C21.7885 10.0641 23.7527 8.28804 23.7527 6.0967C23.7526 3.90541 21.7884 2.12925 19.3658 2.12925C17.3594 2.12937 16.0945 3.46816 15.1574 5.07505L15.1757 5.08579C15.1257 5.15363 15.0916 5.21236 15.0641 5.2616C15.0391 5.30617 15.0119 5.35684 14.9808 5.39248C14.9634 5.41245 14.9408 5.43364 14.9098 5.44815C14.8777 5.46309 14.8433 5.46788 14.8093 5.46671C14.748 5.46454 14.6815 5.44022 14.6114 5.40908L14.5951 5.40225L14.5677 5.37783C14.5583 5.36924 14.5445 5.35665 14.5271 5.34071C14.4918 5.30844 14.4412 5.26202 14.3809 5.20593C14.2603 5.09363 14.0995 4.94119 13.9394 4.78301C13.7797 4.6252 13.6195 4.45918 13.4999 4.32004C13.4404 4.25078 13.3888 4.18603 13.3527 4.13056C13.3347 4.10289 13.319 4.07469 13.3081 4.04851C13.2981 4.02466 13.2871 3.99095 13.2918 3.95572L13.2989 3.91372C13.3193 3.81333 13.3637 3.70228 13.4025 3.6168C13.4252 3.56665 13.4472 3.52209 13.4634 3.4908C13.4714 3.4753 13.4779 3.46238 13.4826 3.45369L13.4918 3.43806C14.6211 1.5239 16.6839 0.000127519 19.3658 0ZM19.3658 0.193391C16.7831 0.193518 14.7833 1.66069 13.6806 3.52987L13.6755 3.53964C13.6713 3.54744 13.6646 3.55861 13.6572 3.57285C13.6421 3.60202 13.6215 3.64349 13.6004 3.69005C13.5582 3.78308 13.5173 3.89031 13.505 3.97233C13.51 3.98429 13.522 4.00959 13.5364 4.03191C13.5657 4.07693 13.6111 4.13513 13.6684 4.20186C13.7827 4.33482 13.9392 4.4955 14.0978 4.65212C14.2558 4.80822 14.4145 4.95872 14.5342 5.07016C14.594 5.12581 14.6444 5.17201 14.6794 5.20397C14.6968 5.21991 14.7106 5.23261 14.72 5.24109C14.772 5.26342 14.8001 5.27162 14.8134 5.27332C14.8266 5.25813 14.8403 5.23333 14.8682 5.18346C14.8699 5.18042 14.8714 5.17692 14.8732 5.17369C14.8845 5.15363 14.8973 5.13144 14.9118 5.10728L14.9006 5.10239C15.8497 3.43528 17.1805 1.93598 19.3658 1.93586C21.9066 1.93586 23.9668 3.79852 23.9669 6.0967C23.9669 8.39493 21.9066 10.2585 19.3658 10.2585C17.6864 10.2584 16.2173 9.44401 15.4143 8.22888L12.8554 4.50269C12.1379 3.3173 11.3428 2.33213 10.3371 1.63699C9.33356 0.943424 8.11114 0.528946 6.52461 0.483477C2.97571 0.484657 0.214212 2.79829 0.214171 6C0.214187 9.20683 3.08885 11.8066 6.63424 11.8066C9.20371 11.8065 11.3052 10.6233 12.3245 8.66938L12.4189 8.4799C12.4216 8.47261 12.4289 8.45381 12.4331 8.44083C12.4417 8.41421 12.4519 8.37834 12.4585 8.3412C12.4651 8.30334 12.4673 8.26818 12.4636 8.2406C12.4595 8.2119 12.4502 8.20414 12.4493 8.20348L12.427 8.182C12.4192 8.17419 12.408 8.16225 12.3935 8.14781C12.3641 8.11858 12.3215 8.07716 12.2707 8.0267C12.2511 8.00723 12.2297 7.986 12.2078 7.96419C12.1155 7.87254 12.0044 7.76192 11.8911 7.64968C11.6266 7.38773 11.3535 7.11908 11.278 7.04802C11.2617 7.03618 11.2518 7.03054 11.2465 7.02849C11.2414 7.03172 11.2322 7.03939 11.2191 7.05388C10.7409 8.89047 8.91743 10.2585 6.74082 10.2585C4.20003 10.2584 2.1407 8.39488 2.1407 6.0967C2.14078 3.79857 4.20007 1.93595 6.74082 1.93586C8.92519 1.93586 10.1496 3.43513 11.2171 5.07602L13.571 8.3666C13.9796 8.95138 14.7777 9.81473 15.802 10.53C16.827 11.2459 18.0677 11.8065 19.3658 11.8066C22.9112 11.8066 25.7858 9.20683 25.7858 6C25.7858 2.79319 22.9111 0.193391 19.3658 0.193391Z"
+            fill-rule="evenodd" clip-rule="evenodd" fill="#8F8F9B" />
+          <path
+            d="M19.3658 0.193391C22.9111 0.193391 25.7858 2.79319 25.7858 6C25.7858 9.20683 22.9112 11.8066 19.3658 11.8066C18.0677 11.8065 16.827 11.2459 15.802 10.53C14.7777 9.81473 13.9796 8.95138 13.571 8.3666L11.2171 5.07602C10.1496 3.43513 8.92519 1.93586 6.74082 1.93586C4.20007 1.93595 2.14078 3.79857 2.1407 6.0967C2.1407 8.39488 4.20003 10.2584 6.74082 10.2585C8.91743 10.2585 10.7409 8.89047 11.2191 7.05388C11.2322 7.03939 11.2414 7.03172 11.2465 7.02849C11.2518 7.03054 11.2617 7.03618 11.278 7.04802C11.3535 7.11908 11.6266 7.38773 11.8911 7.64968C12.0044 7.76192 12.1155 7.87254 12.2078 7.96419L12.2707 8.0267L12.3935 8.14781C12.408 8.16225 12.4192 8.17419 12.427 8.182L12.4493 8.20348C12.4502 8.20414 12.4595 8.2119 12.4636 8.2406C12.4673 8.26818 12.4651 8.30334 12.4585 8.3412C12.4519 8.37834 12.4417 8.41421 12.4331 8.44083C12.4289 8.45381 12.4216 8.47261 12.4189 8.4799L12.3245 8.66938C11.3052 10.6233 9.20371 11.8065 6.63424 11.8066C3.08885 11.8066 0.214187 9.20683 0.214171 6C0.214212 2.79829 2.97571 0.484657 6.52461 0.483477C8.11114 0.528946 9.33356 0.943424 10.3371 1.63699C11.3428 2.33213 12.1379 3.3173 12.8554 4.50269L15.4143 8.22888C16.2173 9.44401 17.6864 10.2584 19.3658 10.2585C21.9066 10.2585 23.9669 8.39493 23.9669 6.0967C23.9668 3.79852 21.9066 1.93586 19.3658 1.93586C17.1805 1.93598 15.8497 3.43528 14.9006 5.10239L14.9118 5.10728C14.8973 5.13144 14.8845 5.15363 14.8732 5.17369L14.8682 5.18346C14.8403 5.23333 14.8266 5.25813 14.8134 5.27332C14.8001 5.27162 14.772 5.26342 14.72 5.24109C14.7106 5.23261 14.6968 5.21991 14.6794 5.20397C14.6444 5.17201 14.594 5.12581 14.5342 5.07016C14.4145 4.95872 14.2558 4.80822 14.0978 4.65212C13.9392 4.4955 13.7827 4.33482 13.6684 4.20186C13.6111 4.13513 13.5657 4.07693 13.5364 4.03191C13.522 4.00959 13.51 3.98429 13.505 3.97233C13.5173 3.89031 13.5582 3.78308 13.6004 3.69005C13.6215 3.64349 13.6421 3.60202 13.6572 3.57285C13.6646 3.55861 13.6713 3.54744 13.6755 3.53964L13.6806 3.52987C14.7833 1.66069 16.7831 0.193518 19.3658 0.193391Z"
+            fill="#8F8F9B" />
+        </svg>
+
+        <div class="acc" id="acc">
+          <div class="acc__item">
+            <button class="acc__q" type="button" aria-expanded="true"><span>How does WEBLOOM work?</span><svg
+                viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg></button>
+            <div class="acc__a">
+              <div class="acc__inner">
+                <p>It takes four simple steps: a call, blood work, personal plan and check-ins. Our doctors and
+                  nutritionists will help you.</p>
+              </div>
+            </div>
+          </div>
+          <div class="acc__item">
+            <button class="acc__q" type="button" aria-expanded="false"><span>Who creates my meal plan?</span><svg
+                viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg></button>
+            <div class="acc__a">
+              <div class="acc__inner">
+                <p>A certified nutritionist builds your plan around your goals and blood work, and our doctors review it
+                  before you start.</p>
+              </div>
+            </div>
+          </div>
+          <div class="acc__item">
+            <button class="acc__q" type="button" aria-expanded="false"><span>Can I order a home blood test?</span><svg
+                viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg></button>
+            <div class="acc__a">
+              <div class="acc__inner">
+                <p>Yes, we send a simple home kit to your door. Take the sample, post it back, and we share your results
+                  within a few days.</p>
+              </div>
+            </div>
+          </div>
+          <div class="acc__item">
+            <button class="acc__q" type="button" aria-expanded="false"><span>How long until I see changes?</span><svg
+                viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg></button>
+            <div class="acc__a">
+              <div class="acc__inner">
+                <p>Most clients feel more energy in two to three weeks. Changes in skin, sleep and focus usually follow
+                  by the second month.</p>
+              </div>
+            </div>
+          </div>
+          <div class="acc__item">
+            <button class="acc__q" type="button" aria-expanded="false"><span>Are your nutritionists
+                certified?</span><svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg></button>
+            <div class="acc__a">
+              <div class="acc__inner">
+                <p>Yes, every nutritionist is fully certified, highly experienced, and works closely with our doctors to
+                  keep your plan safe.</p>
+              </div>
+            </div>
+          </div>
+          <div class="acc__item">
+            <button class="acc__q" type="button" aria-expanded="false"><span>Do I need to count calories?</span><svg
+                viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg></button>
+            <div class="acc__a">
+              <div class="acc__inner">
+                <p>No, there is no calorie counting. Your plan gives you simple meals and portions, so you can enjoy
+                  food without numbers.</p>
+              </div>
+            </div>
+          </div>
+          <div class="acc__item">
+            <button class="acc__q" type="button" aria-expanded="false"><span>Can I cancel anytime?</span><svg
+                viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg></button>
+            <div class="acc__a">
+              <div class="acc__inner">
+                <p>Yes, you can cancel at any time in your account or by writing to us. There are no hidden fees and no
+                  long contracts.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA + FOOTER ============ -->
+    <section class="cta" id="contacts">
+      <img class="cta__bg" src="assets/images/blurred-green-hills-background.png" alt="">
+
+      <div class="cta__content">
+        <h2 class="cta__title reveal">Ready to start your personal nutrition longevity <img
+            class="inline-img inline-img--pill" src="assets/images/inline-moss-pill.png" alt=""> journey today?</h2>
+        <p class="cta__p reveal">Book a short call, and our doctors and nutritionists will turn your blood work into a
+          personal meal plan with regular consultations for you.</p>
+        <button class="btn btn--white reveal" type="button" data-modal="The Contact Us button works.">Contact
+          Us</button>
+      </div>
+
+      <footer class="footer glass glass--dark">
+        <div class="footer__top">
+          <span>© 2026 WEBLOOM</span>
+          <i class="footer__line"></i>
+          <span>All rights reserved</span>
+        </div>
+        <nav class="footer__nav" aria-label="Footer">
+          <a href="#top">Home</a>
+          <a href="#about">About</a>
+          <a href="products/index.html">Products</a>
+          <button type="button" data-modal="The Contact Us button works.">Contacts</button>
+        </nav>
+        <img class="footer__logo" src="assets/logo.svg" alt="">
+      </footer>
+    </section>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>
