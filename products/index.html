@@ -52,7 +52,7 @@
     <!-- ============ HERO ============ -->
     <section class="hero" id="hero">
       <picture>
-        <source media="(max-width: 768px)" srcset="../assets/images/products-hero-mobile-woman-in-grass.png">
+        <source media="(max-width: 767px)" srcset="../assets/images/products-hero-mobile-woman-in-grass.png">
         <img class="hero__img" src="../assets/images/products-hero-woman-in-grass.png" alt="Woman lying in the grass">
       </picture>
       <div class="hero__shade"></div>
@@ -363,8 +363,7 @@
       </div>
 
       <div class="pshop__more">
-        <button class="btn btn--outline reveal" type="button"
-          data-modal="The Show More button works, but there are no more products yet.">Show More</button>
+        <button class="btn btn--outline reveal" type="button">Show More</button>
       </div>
     </section>
 
@@ -489,7 +488,10 @@
 
     <!-- ============ CTA + FOOTER ============ -->
     <section class="cta" id="contacts">
-      <img class="cta__bg" src="../assets/images/blurred-green-hills-background.png" alt="">
+      <picture>
+        <source media="(max-width: 767px)" srcset="../assets/images/footer.png">
+        <img class="cta__bg" src="../assets/images/blurred-green-hills-background.png" alt="">
+      </picture>
 
       <div class="cta__content">
         <h2 class="cta__title reveal">Ready to start your personal nutrition longevity <img
