@@ -24,9 +24,11 @@
     </a>
 
     <nav class="nav__pill" id="navMenu" aria-label="Main">
-      <a href="#top">Home</a>
-      <a href="products/index.html">Products</a>
-      <a href="#about">About</a>
+      <div>
+        <a href="#top">Home</a>
+        <a href="products/index.html">Products</a>
+        <a href="#about">About</a>
+      </div>
       <button class="nav__signin nav__signin--mobile" type="button"
         data-modal="The Sign In button works, but this page does not exist yet.">Sign In</button>
     </nav>
@@ -36,15 +38,23 @@
 
     <button class="nav__burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false"
       aria-controls="navMenu">
-      <span></span><span></span>
+      <svg viewBox="0 0 14 14" fill="currentColor" aria-hidden="true">
+        <rect width="6.5" height="6.5" rx="1.4359" />
+        <rect x="7.5" width="6.5" height="6.5" rx="1.4359" />
+        <rect class="burger__sq" y="7.5" width="6.5" height="6.5" rx="1.4359" />
+        <rect x="7.5" y="7.5" width="6.5" height="6.5" rx="1.4359" />
+      </svg>
     </button>
   </header>
 
   <main>
     <!-- ============ HERO ============ -->
     <section class="hero" id="hero">
-      <img class="hero__img" src="assets/images/hero-woman-lying-on-moss-forest.png"
-        alt="Woman lying on moss in a birch forest">
+      <picture>
+        <source media="(max-width: 768px)" srcset="assets/images/hero-mobile-woman-lying-on-moss-forest.png">
+        <img class="hero__img" src="assets/images/hero-woman-lying-on-moss-forest.png"
+          alt="Woman lying on moss in a forest">
+      </picture>
       <div class="hero__shade"></div>
 
       <div class="hero__content">
@@ -136,7 +146,10 @@
         </article>
 
         <article class="card card--workout reveal" style="--d:200ms">
-          <img class="card__img" src="assets/images/woman-workout-with-dumbbell-by-sea.png" alt="" width=1068>
+          <picture>
+            <source media="(max-width: 560px)" srcset="assets/images/woman-workout-with-dumbbell-by-sea-mobile.png">
+            <img class="card__img" src="assets/images/woman-workout-with-dumbbell-by-sea.png" alt="">
+          </picture>
           <div class="card__text">
             <h3>Daily workout guide</h3>
             <p>Step-by-step guidance to build functional strength, improve flexibility, and naturally accelerate your
@@ -258,14 +271,18 @@
 
         <div>
           <figure class="reviews__phone reveal" style="--d:100ms">
-            <img src="assets/images/phone-mockup-testimonials.png" alt="Phone showing client testimonials">
+            <picture>
+              <source media="(max-width: 560px)" srcset="assets/images/phone-2.png">
+              <img src="assets/images/phone-mockup-testimonials.png" alt="Phone showing client testimonials">
+            </picture>
           </figure>
           <figure class="reviews__yoga reveal" style="--d:200ms">
             <img src="assets/images/yoga-mat-and-green-dumbbells.png" alt="Green yoga mat and dumbbells">
           </figure>
         </div>
+      </div>
     </section>
-    </div>
+
 
     <!-- ============ FAQ ============ -->
     <section class="section faq" id="faq">
@@ -388,7 +405,10 @@
 
     <!-- ============ CTA + FOOTER ============ -->
     <section class="cta" id="contacts">
-      <img class="cta__bg" src="assets/images/blurred-green-hills-background.png" alt="">
+      <picture>
+        <source media="(max-width: 768px)" srcset="assets/images/footer.png">
+        <img class="cta__bg" src="assets/images/blurred-green-hills-background.png" alt="">
+      </picture>
 
       <div class="cta__content">
         <h2 class="cta__title reveal">Ready to start your personal nutrition longevity <img

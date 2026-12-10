@@ -25,9 +25,11 @@
     </a>
 
     <nav class="nav__pill" id="navMenu" aria-label="Main">
-      <a href="../index.html">Home</a>
-      <a href="index.html" aria-current="page">Products</a>
-      <a href="../index.html#about">About</a>
+      <div>
+        <a href="../index.html">Home</a>
+        <a href="index.html" aria-current="page">Products</a>
+        <a href="../index.html#about">About</a>
+      </div>
       <button class="nav__signin nav__signin--mobile" type="button"
         data-modal="The Sign In button works, but this page does not exist yet.">Sign In</button>
     </nav>
@@ -37,14 +39,22 @@
 
     <button class="nav__burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false"
       aria-controls="navMenu">
-      <span></span><span></span>
+      <svg viewBox="0 0 14 14" fill="currentColor" aria-hidden="true">
+        <rect width="6.5" height="6.5" rx="1.4359" />
+        <rect x="7.5" width="6.5" height="6.5" rx="1.4359" />
+        <rect class="burger__sq" y="7.5" width="6.5" height="6.5" rx="1.4359" />
+        <rect x="7.5" y="7.5" width="6.5" height="6.5" rx="1.4359" />
+      </svg>
     </button>
   </header>
 
   <main>
     <!-- ============ HERO ============ -->
     <section class="hero" id="hero">
-      <img class="hero__img" src="../assets/images/products-hero-woman-in-grass.png" alt="Woman lying in the grass">
+      <picture>
+        <source media="(max-width: 768px)" srcset="../assets/images/products-hero-mobile-woman-in-grass.png">
+        <img class="hero__img" src="../assets/images/products-hero-woman-in-grass.png" alt="Woman lying in the grass">
+      </picture>
       <div class="hero__shade"></div>
 
       <div class="hero__content">
