@@ -1,0 +1,211 @@
+/* ---------- base (спільне для каталогу і "favorites") ---------- */
+.pcard {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  overflow: hidden;
+  isolation: isolate;
+  padding: var(--pad-card);
+  border-radius: var(--radius);
+  background: var(--card);
+  color: var(--black-text);
+}
+.pcardImg {
+  position: absolute;
+  z-index: -1;
+  object-fit: contain;
+  transition: transform 1s var(--ease);
+}
+.pcard:hover .pcardImg {
+  transform: scale(1.04);
+}
+.pcardCat {
+  position: absolute;
+  top: var(--pad-card);
+  left: var(--pad-card);
+  font-family: var(--second-family);
+  font-size: 21px;
+  line-height: 1.1;
+  letter-spacing: -0.04em;
+  color: var(--dark-gray);
+}
+.pcardMeta {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  column-gap: 16px;
+  align-items: baseline;
+  font-size: 14px;
+  line-height: 1.3;
+  letter-spacing: -0.04em;
+}
+.pcardId {
+  grid-column: 1 / -1;
+  color: var(--dark-gray);
+  min-height: 18px;
+  line-height: 119%;
+  letter-spacing: -0.04em;
+  margin-bottom: 4px;
+}
+.pcardName {
+  font-family: var(--font-family);
+  font-size: inherit;
+  font-weight: 400;
+  letter-spacing: -0.04em;
+  text-transform: uppercase;
+  min-height: 16px;
+  line-height: 119%;
+}
+.pcardPrice {
+  font-size: 16px;
+  font-weight: 600;
+  white-space: nowrap;
+  margin-top: 6px;
+}
+.pcardPrice s {
+  margin-right: 0.3em;
+  color: var(--dark-gray);
+  font-weight: 400;
+}
+.pcardBadge {
+  position: absolute;
+  top: var(--pad-card);
+  left: var(--pad-card);
+  display: inline-flex;
+  align-items: center;
+  height: 48px;
+  padding: 0 31px;
+  border: 1px solid var(--black-text);
+  border-radius: 999px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* ---------- featured (320px+) ---------- */
+.pcardFeat {
+  grid-column: auto;
+  aspect-ratio: 370 / 516;
+}
+.pcardFeat .pcardImg {
+  inset: 10.9% 7.6% 21.3%;
+  width: 84.8%;
+  height: 67.8%;
+}
+
+/* ---------- grid (каталог) ---------- */
+.pcardGrid {
+  aspect-ratio: 370 / 516;
+}
+.pcardGrid .pcardImg {
+  inset: 10.9% 7.6% 21.3%;
+  width: 84.8%;
+  height: 67.8%;
+}
+
+/* ---------- grid, 2 в ряд ---------- */
+.pcardGrid.pcardCols2 {
+  aspect-ratio: 1 / 1.45;
+  padding: 16px;
+}
+.pcardGrid.pcardCols2 .pcardCat {
+  top: 16px;
+  left: 16px;
+  font-size: 16px;
+}
+.pcardGrid.pcardCols2 .pcardImg {
+  inset: 14% 6% 28%;
+  width: 88%;
+  height: 58%;
+}
+.pcardGrid.pcardCols2 .pcardMeta {
+  font-size: 12px;
+}
+.pcardGrid.pcardCols2 .pcardName {
+  overflow-wrap: anywhere;
+}
+
+@media (min-width: 768px) {
+  .pcardCat {
+    font-size: clamp(22px, 2.3vw, 32px);
+  }
+  .pcardMeta {
+    grid-template-columns: minmax(0, 1fr) auto;
+    font-size: 16px;
+  }
+
+  /* featured */
+  .pcardFeat {
+    aspect-ratio: 350 / 440;
+  }
+  .pcardFeat.pcardWide {
+    grid-column: 1 / -1;
+    aspect-ratio: 2.2 / 1;
+  }
+  .pcardFeat .pcardMeta {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .pcardFeat .pcardPrice {
+    margin-top: 12px;
+    height: 16px;
+    line-height: 75%;
+  }
+  .pcardFeat .pcardImg {
+    inset: 0;
+    width: 100%;
+    height: auto;
+  }
+  .pcardWide .pcardImg {
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  /* grid */
+  .pcardGrid {
+    aspect-ratio: 1 / 1;
+  }
+  .pcardGrid .pcardImg {
+    inset: 8% 7% 21%;
+    width: 86%;
+    height: 71%;
+  }
+  .pcardGrid.pcardCols2 {
+    aspect-ratio: 1 / 1;
+    padding: var(--pad-card);
+  }
+  .pcardGrid.pcardCols2 .pcardCat {
+    top: var(--pad-card);
+    left: var(--pad-card);
+    font-size: clamp(22px, 2.3vw, 32px);
+  }
+  .pcardGrid.pcardCols2 .pcardImg {
+    inset: 8% 7% 21%;
+    width: 86%;
+    height: 71%;
+  }
+  .pcardGrid.pcardCols2 .pcardMeta {
+    font-size: 16px;
+  }
+  .pcardGrid.pcardCols2 .pcardName {
+    overflow-wrap: normal;
+  }
+}
+
+@media (min-width: 1440px) {
+  .pcardCat {
+    font-size: clamp(22px, 1.667vw, 32px);
+  }
+  .pcardFeat {
+    aspect-ratio: 374 / 500;
+  }
+  .pcardFeat.pcardWide {
+    grid-column: auto;
+    aspect-ratio: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pcardImg {
+    transition: none;
+  }
+}

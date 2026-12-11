@@ -1,0 +1,197 @@
+.cta {
+  position: relative;
+  overflow: hidden;
+  color: var(--white);
+  padding: 0 16px 16px;
+  background: var(--green-900);
+  min-height: 900px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+.ctaBg {
+  position: absolute;
+  right: 0;
+  left: 0;
+  bottom: 0;
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+.ctaContent {
+  position: relative;
+  padding-top: 0;
+  top: 0;
+  margin: 0 auto;
+  width: 100%;
+  min-width: 363px;
+  max-width: 500px;
+}
+.ctaTitle {
+  font-size: 28px;
+  font-weight: 400;
+  letter-spacing: -0.04em;
+  line-height: 106%;
+  margin-bottom: 24px;
+}
+.ctaP {
+  font-size: 12px;
+  line-height: 119%;
+  letter-spacing: -0.04em;
+  margin-bottom: 32px;
+}
+.ctaContent .ctaBtn {
+  display: flex;
+  margin: 0;
+  width: 100%;
+  max-width: 296px;
+  justify-self: center;
+}
+
+.cta .footer {
+  border-radius: 24px;
+  margin-top: 110px;
+  position: relative;
+  padding: 28px;
+  overflow: hidden;
+  min-height: 370px;
+  bottom: 0;
+}
+.footerTop {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  width: 100%;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 119%;
+  letter-spacing: -0.04em;
+}
+.footerTop::after {
+  content: '';
+  align-self: stretch;
+  height: 1px;
+  background: #eff2f7;
+  width: 100%;
+}
+.footerLine {
+  display: none;
+  flex: 1;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.45);
+}
+.footerNav {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 47px;
+  margin: 40px;
+  padding: 0;
+  font-size: 16px;
+}
+.footerNav a,
+.footerNav button {
+  background: none;
+  border: 0;
+  padding: 0;
+  transition: opacity 0.3s;
+}
+.footerNav a:hover,
+.footerNav button:hover {
+  opacity: 0.6;
+}
+.footerLogo {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 -5px -43px;
+  pointer-events: none;
+}
+
+@media (min-width: 390px) {
+  .ctaTitle {
+    font-size: 32px;
+  }
+}
+@media (min-width: 768px) {
+  .cta {
+    padding: 0 40px 40px;
+    min-height: 978px;
+  }
+  .ctaBg {
+    width: auto;
+    object-position: bottom;
+  }
+  .ctaContent {
+    padding-top: 200px;
+    width: auto;
+    max-width: 751px;
+  }
+  .ctaTitle {
+    font-size: 60px;
+    line-height: 108%;
+    margin-bottom: 28px;
+  }
+  .ctaP {
+    font-size: 16px;
+    margin-bottom: 40px;
+  }
+  .ctaContent .ctaBtn {
+    margin: 0 auto;
+    width: max-content;
+    min-width: 296px;
+  }
+  .cta .footer {
+    padding: 32px 32px 0;
+    min-height: 0px;
+  }
+  .footerTop {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    gap: 32px;
+    width: auto;
+    font-size: 16px;
+  }
+  .footerTop::after {
+    content: none;
+  }
+  .footerLine {
+    display: block;
+  }
+  .footerNav {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: normal;
+    gap: 0;
+    max-width: 100%;
+    margin: 60px auto;
+  }
+  .footerLogo {
+    margin: 0px 0 -23px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .ctaContent {
+    max-width: 1028px;
+  }
+}
+
+@media (min-width: 1440px) {
+  .ctaTitle {
+    max-width: 1028px;
+  }
+  .cta .footer {
+    min-height: 370px;
+  }
+  .footerNav {
+    max-width: 972px;
+    padding: 18px 3px;
+  }
+  .footerLogo {
+    margin: 0px 0 -60px;
+  }
+}

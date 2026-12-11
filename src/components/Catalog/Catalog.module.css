@@ -1,0 +1,237 @@
+.pshop {
+  padding: 80px var(--gutter) 0;
+  scroll-margin-top: 0;
+}
+.pfilters {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: flex-start;
+  overflow-x: auto;
+  margin: 0 calc(var(--gutter) * -1);
+  padding: 0 var(--gutter);
+  gap: 16px;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+.pfilters::-webkit-scrollbar {
+  display: none;
+}
+.pfilters .pfilterBtn {
+  flex: none;
+  width: 196px;
+  min-width: 0;
+}
+
+.ptoolbar {
+  position: relative;
+  z-index: 5;
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: stretch;
+  justify-content: space-between;
+  gap: 32px;
+  min-height: 24px;
+  margin: 48px 0;
+  font-size: 16px;
+  letter-spacing: -0.04em;
+}
+.ptoolbarRight {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-right: 12px;
+}
+.pview {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+.pviewBtn {
+  display: none;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--light-gray);
+  line-height: 0;
+  transition: color 0.25s;
+}
+.pviewBtn:hover {
+  color: var(--dark-gray);
+}
+.pviewBtn[aria-pressed='true'] {
+  color: var(--black-text);
+}
+.pviewBtn svg {
+  display: block;
+  height: 18px;
+  width: auto;
+}
+.pviewBtnOne,
+.pviewBtnTwo {
+  display: block;
+}
+
+/* Sort: custom dropdown */
+.psort {
+  position: relative;
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+}
+.psortBtn {
+  position: relative;
+  padding: 0 16px 0 0;
+  border: 0;
+  border-bottom: 1px solid var(--black-text);
+  background: none;
+  font: inherit;
+  letter-spacing: inherit;
+  line-height: 1.25;
+}
+.psortBtn::after {
+  content: '';
+  position: absolute;
+  right: 2px;
+  top: 50%;
+  margin-top: -1px;
+  border: 4px solid transparent;
+  border-top-color: currentColor;
+  border-bottom-width: 0;
+  transition: transform 0.3s var(--ease);
+}
+.psortBtn[aria-expanded='true']::after {
+  transform: rotate(180deg);
+}
+.psortList {
+  position: absolute;
+  top: auto;
+  bottom: calc(100% + 12px);
+  left: 0;
+  z-index: 10;
+  min-width: 190px;
+  margin: 0;
+  padding: 8px;
+  list-style: none;
+  background: var(--white);
+  border: 1px solid var(--light-gray);
+  border-radius: 14px;
+  box-shadow: 0 16px 40px rgba(26, 31, 20, 0.12);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(6px);
+  transition:
+    opacity 0.25s,
+    transform 0.3s var(--ease),
+    visibility 0.25s;
+}
+.psortList.isOpen {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+}
+.psortList li {
+  padding: 9px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+.psortList li:hover {
+  background: var(--card);
+}
+.psortList li[aria-selected='true'] {
+  font-weight: 600;
+}
+
+/* --cols виставляє Catalog.tsx (inline) */
+.pgrid {
+  display: grid;
+  grid-template-columns: repeat(var(--cols), minmax(0, 1fr));
+  gap: var(--gap);
+}
+.pshopMore {
+  display: flex;
+  justify-content: center;
+  margin-top: 48px;
+}
+.pshopMore .pshopMoreBtn {
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .pshop {
+    padding: clamp(72px, 8.125vw, 160px) var(--gutter) 0;
+  }
+  .pfilters {
+    flex-wrap: wrap;
+    justify-content: center;
+    row-gap: 12px;
+    margin: 0;
+    padding: 0;
+    overflow-x: visible;
+  }
+  .pfilters .pfilterBtn {
+    flex: 0 0 calc((100% - 32px) / 3);
+    width: auto;
+  }
+
+  .ptoolbar {
+    flex-direction: row;
+    align-items: center;
+    gap: 24px;
+    margin: 40px 0;
+  }
+  .ptoolbarRight {
+    justify-content: flex-start;
+    padding-right: 0;
+  }
+  .pview {
+    gap: 12px;
+  }
+  .pviewBtn svg {
+    height: 20px;
+  }
+  .pviewBtnOne,
+  .pviewBtnFour {
+    display: none;
+  }
+  .pviewBtnTwo,
+  .pviewBtnThree {
+    display: block;
+  }
+  .psortList {
+    top: calc(100% + 12px);
+    bottom: auto;
+    transform: translateY(-6px);
+  }
+
+  .pshopMore {
+    margin-top: 40px;
+  }
+  .pshopMore .pshopMoreBtn {
+    width: min(100%, 296px);
+  }
+}
+
+@media (min-width: 1440px) {
+  .pfilters {
+    flex-wrap: nowrap;
+  }
+  .pfilters .pfilterBtn {
+    flex: 0 1 189px;
+  }
+
+  .pviewBtnTwo {
+    display: none;
+  }
+  .pviewBtnThree,
+  .pviewBtnFour {
+    display: block;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .psortList {
+    transition: none;
+  }
+}

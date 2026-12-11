@@ -1,0 +1,135 @@
+.pintro {
+  padding-top: 80px;
+}
+.pintro .pintroHeadline {
+  font-size: var(--h);
+  margin-left: clamp(24px, 14vw, 23.7%);
+  padding-right: var(--gutter);
+  line-height: 108%;
+}
+.pintro .pintroImg {
+  display: none;
+  width: 1em;
+  height: 1em;
+  vertical-align: 0.14em;
+  margin: -0.3em 0.06em;
+}
+.pintro .pintroImg.pintroImgSp {
+  margin-left: 0.22em;
+}
+
+.pfeature {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+  margin: 48px var(--gutter) 0;
+}
+.pfeatureCard {
+  order: 1;
+  background: var(--card);
+  border-radius: var(--radius);
+  padding: var(--pad-card);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+}
+.pfeatureCard .pfeatureLabel {
+  display: none;
+  background-color: var(--light-gray);
+  margin-bottom: 28px;
+}
+.pfeatureTitle {
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: -0.04em;
+  margin-bottom: 20px;
+}
+.pfeatureP {
+  font-size: 14px;
+  line-height: 128%;
+  letter-spacing: -0.04em;
+  max-width: none;
+}
+.pfeaturePFirst {
+  margin-bottom: 12px;
+}
+.pfeatureCard .pfeatureBtn {
+  width: 100%;
+}
+.pfeatureImg {
+  order: 2;
+  aspect-ratio: 1056 / 588;
+  min-width: 0;
+  min-height: 0;
+}
+.pfeatureImg img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+@media (min-width: 768px) {
+  .pintro {
+    padding-top: 120px;
+  }
+  .pintro .pintroHeadline {
+    line-height: 1.08;
+    margin-left: var(--offset);
+  }
+  .pintro .pintroImg {
+    display: inline-block;
+  }
+  .pfeature {
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+    gap: var(--gap);
+    margin: 40px var(--gutter) 0;
+  }
+  .pfeatureImg {
+    order: 0;
+    aspect-ratio: auto;
+    min-height: 360px;
+  }
+  .pfeatureCard {
+    order: 0;
+    gap: 24px;
+  }
+  .pfeatureCard .pfeatureLabel {
+    display: inline-block;
+  }
+  .pfeatureTitle {
+    font-size: clamp(22px, 2.3vw, 32px);
+    margin-bottom: 28px;
+  }
+  .pfeatureP {
+    font-size: 16px;
+    line-height: 119%;
+    max-width: 490px;
+  }
+  .pfeatureCard .pfeatureBtn {
+    width: 184px;
+  }
+}
+
+@media (min-width: 1440px) {
+  .pintro {
+    padding-top: 160px;
+  }
+  .pfeature {
+    grid-template-columns: minmax(0, 1056fr) minmax(0, 772fr);
+  }
+  .pfeatureCard .pfeatureBtn {
+    width: 200px;
+  }
+  .pfeatureTitle {
+    font-size: clamp(22px, 1.667vw, 32px);
+  }
+}
+
+@media (min-width: 1440px) and (max-width: 1852px) {
+  .pintro .pintroHeadline {
+    margin-left: clamp(40px, calc((100vw - 1440px) * 0.9 + 40px), 23.7%);
+  }
+}

@@ -1,41 +1,45 @@
-# WEBLOOM 🌿
+# WEBLOOM
 
-Responsive multi-page website for a fictional nutrition and wellness studio.
-Built with semantic HTML, CSS and vanilla JavaScript, no frameworks.
+Багатосторінковий сайт вигаданої студії нутриціології. React 19 + TypeScript + Vite + React Router + CSS Modules.
 
-## Pages
-- **Home** (`index.html`): hero, services, tools, reviews, FAQ, contact CTA
-- **Products** (`products/index.html`): featured items, gallery, catalog with category filters, sorting and a 1–4 columns-per-row switch
-
-## Run locally
-Open `index.html` in a browser, preferably with Live Server in VS Code.
-
-## Project structure
+## Запуск
 ```
-index.html              home page
-products/index.html     products page
-css/style.css           shared styles
-css/products.css        products page styles (scoped to .page-products)
-js/main.js              scroll, modals, FAQ accordion, reveal animations
-js/products.js          catalog filters, sorting, grid view switch
-assets/logo.svg         logo (white)
-assets/images/*.png     images
+npm install
+npm run dev
 ```
 
-## Features
-- Responsive layout: desktop (designed at 1920px), tablet (≤1024px), mobile (≤768px)
-- Fluid typography and spacing
-- Accessible FAQ accordion, modals, filters and sort dropdown (ARIA)
-- Scroll reveal animations and header that changes on scroll
-- Buttons without a target page open a modal
+## public/
+```
+public/logo.svg
+public/sprite.svg
+public/images/*.png
+```
+У коді: `/logo.svg`, `/sprite.svg#icon-…`, `/images/….png`.
 
-## Behavior
-- Home / logo: top of the home page. Products / View Products: products page
-- Sign In, Contact Us, Show More: modal window
-- Catalog: filter by category, sort by price or name, switch columns per row (3/4 on desktop, 2/3 on tablet, 1/2 on mobile)
+## Структура
+```
+src/
+  index.css            normalize + спільні класи (btn, pill, glass, reveal, label, headline…)
+  components/
+    App, Layout        Header + Faq + Footer спільні для "/" і "/products"
+    Header, Faq, Footer, Modal, ScrollManager
+    Hero, Intro, Cards, Gauge, Metric, Photo, Tools, Reviews        (головна)
+    ProductsHero, ProductsIntro, ProductsFavourites,
+    ProductsGallery, Catalog, ProductCard                           (/products)
+  pages/               HomePage, ProductsPage
+  hooks/               useReveal, useInView, useCountUp, useParallax, useScrolled, useMediaQuery
+  context/             ModalContext (openModal з будь-якого місця)
+  data/                products.ts, faq.ts
+```
 
-## Fonts
-Epilogue (headings) and Inter (body) from Google Fonts. To change them, edit the font variables in `css/style.css` and the `<link>` in `<head>`.
-
-## Tech
-HTML5 · CSS3 (Grid, Flexbox, custom properties) · JavaScript (ES6)
+## Куди переїхав js/main.js і js/products.js
+| Було | Стало |
+| --- | --- |
+| header: glass після скролу, burger, Escape | `Header` + `useScrolled` |
+| smooth anchor scroll (#about, #top) | `ScrollManager` |
+| модалка `[data-modal]` | `Modal`, `ModalProvider`, `useModal()` |
+| FAQ акордеон | `Faq` (state `openIndex`) |
+| reveal on scroll | `useReveal` |
+| gauge + counters | `Gauge`, `Metric`, `useInView`, `useCountUp` |
+| hero parallax | `useParallax` (`Hero`, `ProductsHero`) |
+| фільтри, сортування, 1–4 в ряд, Show More | `Catalog` + `data/products.ts` |

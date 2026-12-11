@@ -1,0 +1,32 @@
+/* Змінні, спільні для секцій сторінки /products */
+.pageProducts {
+  --gutter: 16px;
+  --gap: 12px;
+  --offset: 0px;
+  --pad-card: 28px;
+  --h: clamp(26px, 7.7vw, 34px);
+}
+
+@media (min-width: 390px) {
+  .pageProducts {
+    --h: clamp(28px, 7.7vw, 34px);
+  }
+}
+
+@media (min-width: 768px) {
+  .pageProducts {
+    --gutter: 24px;
+    --offset: 12%;
+    --pad-card: clamp(20px, 2.5vw, 32px);
+    --h: clamp(30px, 4.6vw, 44px);
+  }
+}
+
+@media (min-width: 1440px) {
+  .pageProducts {
+    --gutter: 40px;
+    --offset: 23.7%;
+    --h: clamp(34px, 3.125vw, 60px);
+    --pad-card: clamp(20px, 1.667vw, 32px);
+  }
+}

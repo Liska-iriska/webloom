@@ -1,0 +1,198 @@
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  max-width: 1920px;
+  margin: 0 auto;
+  z-index: 50;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  padding: 32px 16px;
+  color: var(--white);
+  transition: padding 0.4s var(--ease);
+}
+.nav::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: rgba(26, 31, 20, 0.4);
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
+  opacity: 0;
+  transition: opacity 0.4s;
+}
+.nav.isScrolled {
+  padding: 16px;
+}
+.nav.isScrolled::before {
+  opacity: 1;
+}
+.navLogo img {
+  height: 12px;
+  width: auto;
+  transition: opacity 0.3s;
+}
+.navLogo img:hover {
+  opacity: 0.7;
+}
+
+/* burger (mobile) */
+.navBurger {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 14px;
+  height: 14px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: var(--white);
+  position: relative;
+  z-index: 2;
+  transition: background-color 0.3s;
+}
+.navBurger :global(.burger__sq) {
+  transform-box: fill-box;
+  transform-origin: center;
+  transition:
+    opacity 0.3s,
+    transform 0.8s var(--ease);
+}
+.navBurger[aria-expanded='true'] :global(.burger__sq) {
+  opacity: 0;
+  transform: translate(-7px, 9px) scale(0.3);
+}
+
+.navPill {
+  position: fixed;
+  top: 76px;
+  left: 16px;
+  right: 16px;
+  z-index: 1;
+  width: auto;
+  height: auto;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0;
+  border: 1px solid rgba(239, 242, 247, 0.6);
+  border-radius: 28px;
+  background: rgba(26, 31, 20, 0.3);
+  -webkit-backdrop-filter: blur(30px);
+  backdrop-filter: blur(30px);
+  font-size: 14px;
+  font-weight: 400;
+  opacity: 0;
+  visibility: hidden;
+  transform-origin: calc(100% - 20px) -24px;
+  transform: scale(0.06);
+  transition:
+    opacity 0.25s,
+    transform 0.4s var(--ease),
+    visibility 0.4s;
+}
+.navPill.isOpen {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+  transition:
+    opacity 0.3s 0.05s,
+    transform 0.6s var(--ease),
+    visibility 0s;
+}
+.navPill::before,
+.navPill::after {
+  content: '';
+  align-self: stretch;
+  height: 1px;
+  background: rgba(239, 242, 247, 0.85);
+}
+.navPill div {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 47px;
+  margin-top: 40px;
+}
+.navPill a {
+  font-size: 14px;
+  transition: opacity 0.3s;
+}
+.navPill a:hover {
+  opacity: 0.7;
+}
+.nav .navSigninDesktop {
+  display: none;
+  justify-self: end;
+  width: 128px;
+}
+.navSigninMobile {
+  margin: 40px 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 128px;
+  height: 48px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--white);
+  color: var(--black-text);
+  font-size: 16px;
+  font-weight: 600;
+}
+
+@media (min-width: 768px) {
+  .nav {
+    grid-template-columns: 1fr auto 1fr;
+    padding: 40px;
+  }
+  .nav.isScrolled {
+    padding: 16px 40px;
+  }
+  .navBurger {
+    display: none;
+  }
+  .nav .navSigninDesktop {
+    display: inline-flex;
+  }
+  .navSigninMobile {
+    display: none;
+  }
+  .navPill {
+    position: static;
+    z-index: auto;
+    width: 294px;
+    height: 48px;
+    padding: 0;
+    flex-direction: row;
+    gap: 32px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.06);
+    -webkit-backdrop-filter: blur(50px);
+    backdrop-filter: blur(50px);
+    font-size: 16px;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+  }
+  .navPill::before,
+  .navPill::after {
+    content: none;
+  }
+  .navPill div {
+    flex-direction: row;
+    gap: 32px;
+    margin-top: 0;
+  }
+  .navPill a {
+    font-size: 16px;
+    padding: 10px 0;
+  }
+}

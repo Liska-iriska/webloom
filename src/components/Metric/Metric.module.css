@@ -1,0 +1,64 @@
+.metric {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-width: 0;
+}
+.metricNum {
+  display: flex;
+  font-family: var(--font-family);
+  height: 24px;
+  font-weight: 400;
+  font-size: 28px;
+  line-height: 86%;
+  letter-spacing: -0.04em;
+  padding: 0;
+}
+.metricNum b {
+  display: flex;
+  font-family: var(--font-family);
+  font-weight: 400;
+  height: 24px;
+}
+.metricName {
+  font-size: 12px;
+  line-height: 133%;
+  letter-spacing: -0.04em;
+  margin: 4px 0 12px;
+  opacity: 0.8;
+  text-transform: lowercase;
+  color: rgba(239, 242, 247, 0.7);
+}
+.metricBar {
+  display: block;
+  width: 100%;
+  height: 0;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 3px;
+  transition: height 1.5s cubic-bezier(0.33, 1, 0.68, 1);
+}
+/* --h = значення метрики (12 → 12px, 35 → 35px, 62 → 62px) */
+.metric.isVisible .metricBar {
+  height: calc(var(--h) * 1px);
+}
+
+@media (min-width: 768px) {
+  .metricNum {
+    font-size: 32px;
+    line-height: 1;
+    letter-spacing: normal;
+  }
+  .metricName {
+    font-size: 16px;
+    line-height: 119%;
+    margin: 8px 0 12px;
+    text-transform: none;
+    color: inherit;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .metricBar {
+    transition: none;
+  }
+}

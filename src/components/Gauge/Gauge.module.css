@@ -1,0 +1,57 @@
+.gauge {
+  position: relative;
+  width: 122px;
+  margin: 20px auto 0;
+}
+.gauge svg {
+  width: 100%;
+  display: block;
+  overflow: visible;
+}
+.gauge path {
+  fill: none;
+  stroke-linecap: round;
+  stroke-width: 6;
+}
+.gaugeTrack {
+  stroke: var(--light-gray);
+}
+.gaugeBar {
+  stroke: var(--white);
+  stroke-dasharray: 100 100;
+  stroke-dashoffset: 101;
+  transition: stroke-dashoffset 1.5s cubic-bezier(0.33, 1, 0.68, 1);
+}
+.gauge.isVisible .gaugeBar {
+  stroke-dashoffset: calc(100 - var(--v));
+}
+.gaugeValue {
+  font-family: var(--second-family);
+  font-size: 32px;
+  line-height: 106%;
+  height: 26px;
+  letter-spacing: -0.04em;
+  margin-top: -26px;
+}
+.gaugeValue b {
+  font-weight: 400;
+}
+.gaugeValue small {
+  display: block;
+  font-size: 16px;
+  color: rgba(239, 242, 247, 0.8);
+  height: 14px;
+  margin-top: -10px;
+}
+
+@media (min-width: 768px) {
+  .gauge {
+    margin: 0 auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gaugeBar {
+    transition: none;
+  }
+}
