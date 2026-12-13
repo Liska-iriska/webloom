@@ -16,13 +16,13 @@ export default function ProductsHero() {
       <picture>
         <source
           media="(max-width: 1500px)"
-          srcSet="/images/products-hero-mobile-woman-in-grass1.png"
+          srcSet="/images/products-hero-woman-in-grass.png"
         />
         <source media="(max-width: 767px)" srcSet="/images/tablet-woman.png" />
         <img
           ref={imgRef}
           className={css.heroImg}
-          src="/images/products-hero-woman-in-grass.png"
+          src="/images/products-hero-woman-in-grass1.png"
           alt="Woman lying in the grass"
         />
       </picture>
