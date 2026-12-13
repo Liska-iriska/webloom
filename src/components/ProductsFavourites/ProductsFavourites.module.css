@@ -10,7 +10,7 @@
   margin-bottom: 48px;
 }
 .pfavTitle {
-  text-align: center;
+  text-align: left;
   font-size: var(--h);
   font-weight: 400;
   line-height: 1.17;
@@ -42,7 +42,6 @@
     margin-bottom: 40px;
   }
   .pfavTitle {
-    text-align: left;
     line-height: 1.08;
   }
   .pfavActions {

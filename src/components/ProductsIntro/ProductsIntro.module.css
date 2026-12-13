@@ -1,10 +1,8 @@
 .pintro {
-  padding-top: 80px;
+  padding: 80px 16px 0;
 }
 .pintro .pintroHeadline {
   font-size: var(--h);
-  margin-left: clamp(24px, 14vw, 23.7%);
-  padding-right: var(--gutter);
   line-height: 108%;
 }
 .pintro .pintroImg {
@@ -22,7 +20,7 @@
   display: grid;
   grid-template-columns: 1fr;
   gap: 32px;
-  margin: 48px var(--gutter) 0;
+  margin: 48px 0;
 }
 .pfeatureCard {
   order: 1;

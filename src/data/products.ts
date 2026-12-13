@@ -5,9 +5,9 @@ export interface Product {
   id: number
   name: string
   price: number
-
   oldPrice?: number
   image: string
+  imageMobile?: string
   alt: string
 }
 
@@ -20,6 +20,7 @@ export interface CatalogProduct extends Product {
 export interface FeaturedProduct extends Product {
   badge?: string
   wide?: boolean
+  imageMobile?: string
 }
 
 export const filters: { value: 'all' | Category; label: string }[] = [
@@ -165,6 +166,7 @@ export const featuredProducts: FeaturedProduct[] = [
     badge: 'Sale',
     wide: true,
     image: '/images/product-wellness-cookbook-set2.webp',
+    imageMobile: '/images/product-wellness-cookbook-set.webp',
     alt: 'Yoga mat, dumbbells and the WEBLOOM cookbook set',
   },
 ]

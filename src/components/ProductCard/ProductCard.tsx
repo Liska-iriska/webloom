@@ -6,14 +6,11 @@ import css from './ProductCard.module.css'
 
 interface ProductCardProps {
   product: Product
-  /** grid — картка каталогу; featured / wide — "Find your wellness favorites" */
   variant: 'grid' | 'featured' | 'wide'
-  /** кількість карток у ряд (лише для grid) */
   cols?: number
-  /** підпис категорії (лише для grid) */
   categoryLabel?: string
   badge?: string
-  /** затримка reveal-анімації, ms */
+
   delay?: number
 }
 
@@ -28,7 +25,7 @@ export default function ProductCard({
   delay = 0,
 }: ProductCardProps) {
   const ref = useRef<HTMLElement>(null)
-  const { id, name, price, oldPrice, image, alt } = product
+  const { id, name, price, oldPrice, image, imageMobile, alt } = product
 
   useReveal(ref)
 
@@ -47,7 +44,12 @@ export default function ProductCard({
     >
       {badge && <span className={css.pcardBadge}>{badge}</span>}
       {categoryLabel && <span className={css.pcardCat}>{categoryLabel}</span>}
-      <img className={css.pcardImg} src={image} alt={alt} loading="lazy" />
+      <picture>
+        {imageMobile && (
+          <source media="(max-width: 767px)" srcSet={imageMobile} />
+        )}
+        <img className={css.pcardImg} src={image} alt={alt} loading="lazy" />
+      </picture>
       <div className={css.pcardMeta}>
         <span className={css.pcardId}>({id})</span>
         <h3 className={css.pcardName}>{name}</h3>
