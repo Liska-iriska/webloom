@@ -28,16 +28,9 @@
   letter-spacing: -0.04em;
 }
 
-.close {
-  position: absolute;
-  top: 20px;
-  right: 20px;
-  display: flex;
-  padding: 0;
-  border: none;
-  background: none;
-  color: var(--black-text);
-  cursor: pointer;
+.modal .closeBtn {
+  width: 184px;
+  margin: 28px auto 0;
 }
 
 @keyframes fadeIn {

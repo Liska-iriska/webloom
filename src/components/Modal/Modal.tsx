@@ -43,18 +43,15 @@ export default function Modal({ onClose, labelledBy, children }: ModalProps) {
         aria-modal="true"
         aria-labelledby={labelledBy}
       >
+        {children}
         <button
           ref={closeRef}
           type="button"
-          className={css.close}
-          aria-label="Close"
+          className={`btn btnOutline ${css.closeBtn}`}
           onClick={onClose}
         >
-          <svg width={32} height={32} aria-hidden="true">
-            <use href="/sprite.svg#icon-close" />
-          </svg>
+          Close
         </button>
-        {children}
       </div>
     </div>,
     document.body,
