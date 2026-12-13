@@ -78,7 +78,7 @@ export const catalogProducts: CatalogProduct[] = [
   },
   {
     id: 33,
-    name: 'Wellness & cookbook set',
+    name: 'Wellness set',
     price: 249,
     oldPrice: 312,
     categories: ['daily-rituals', 'sets'],

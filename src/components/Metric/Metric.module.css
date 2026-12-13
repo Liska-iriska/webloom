@@ -37,7 +37,6 @@
   border-radius: 3px;
   transition: height 1.5s cubic-bezier(0.33, 1, 0.68, 1);
 }
-/* --h = значення метрики (12 → 12px, 35 → 35px, 62 → 62px) */
 .metric.isVisible .metricBar {
   height: calc(var(--h) * 1px);
 }

@@ -143,7 +143,6 @@
   font-weight: 600;
 }
 
-/* --cols виставляє Catalog.tsx (inline) */
 .pgrid {
   display: grid;
   grid-template-columns: repeat(var(--cols), minmax(0, 1fr));

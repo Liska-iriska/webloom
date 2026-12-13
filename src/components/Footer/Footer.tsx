@@ -35,8 +35,8 @@ export default function Footer() {
         </h2>
         <p className={`${css.ctaP} reveal`}>
           Book a short call, and our doctors and nutritionists will turn your
-          blood work into a personal meal plan with regular consultations for
-          you.
+          blood <br /> work into a personal meal plan with regular consultations
+          for you.
         </p>
         <button
           className={`btn btnWhite ${css.ctaBtn} reveal`}

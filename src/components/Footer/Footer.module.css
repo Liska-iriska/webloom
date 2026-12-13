@@ -178,6 +178,9 @@
   .ctaContent {
     max-width: 1028px;
   }
+  .ctaP br {
+    display: none;
+  }
 }
 
 @media (min-width: 1440px) {
