@@ -25,8 +25,10 @@
   top: 0;
   margin: 0 auto;
   width: 100%;
-  min-width: 363px;
   max-width: 500px;
+}
+.ctaContent br {
+  display: none;
 }
 .ctaTitle {
   font-size: 28px;
@@ -113,6 +115,12 @@
 @media (min-width: 390px) {
   .ctaTitle {
     font-size: 32px;
+  }
+  .ctaContent {
+    min-width: 363px;
+  }
+  .ctaContent br {
+    display: block;
   }
 }
 @media (min-width: 768px) {
