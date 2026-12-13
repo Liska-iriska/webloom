@@ -1,19 +1,15 @@
 import { useRef } from 'react'
 import { Link } from 'react-router-dom'
 import { useParallax } from '@/hooks/useParallax'
-import { useReveal } from '@/hooks/useReveal'
-import { cssVars } from '@/utils/cssVars'
 import css from './Hero.module.css'
 
 export default function Hero() {
-  const sectionRef = useRef<HTMLElement>(null)
   const imgRef = useRef<HTMLImageElement>(null)
 
-  useReveal(sectionRef)
   useParallax(imgRef)
 
   return (
-    <section className={css.hero} id="hero" ref={sectionRef}>
+    <section className={css.hero} id="hero">
       <picture>
         <source
           media="(max-width: 520px)"
@@ -33,16 +29,13 @@ export default function Hero() {
       <div className={css.heroShade}></div>
 
       <div className={css.heroContent}>
-        <h1 className={`${css.heroTitle} reveal`}>
+        <h1 className={css.heroTitle}>
           Transform your
           <br />
           body and spirit
         </h1>
 
-        <div
-          className={`${css.heroSide} reveal`}
-          style={cssVars({ '--d': '120ms' })}
-        >
+        <div className={css.heroSide}>
           <p>
             WEBLOOM is a longevity nutrition studio. Our doctors and
             nutritionists turn your blood work and daily habits into a personal

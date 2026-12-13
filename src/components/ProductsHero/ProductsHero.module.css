@@ -53,11 +53,30 @@
   line-height: 119%;
   letter-spacing: -0.04em;
   text-align: left;
+  animation-delay: 150ms;
+}
+.heroTitle,
+.heroNote {
+  animation: heroIn 0.9s var(--ease) both;
+}
+@keyframes heroIn {
+  from {
+    opacity: 0;
+    transform: translateY(26px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .heroImg {
     transform: none;
+  }
+  .heroTitle,
+  .heroSide {
+    animation: none;
   }
 }
 

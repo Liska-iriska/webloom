@@ -1,9 +1,5 @@
 import { useEffect, type RefObject } from 'react'
 
-/**
- * Scroll-reveal: спостерігає всі елементи з класом `reveal` всередині ref
- * (і сам ref-елемент, якщо в нього є цей клас) та додає `isVisible`.
- */
 export function useReveal(ref: RefObject<HTMLElement | null>) {
   useEffect(() => {
     const root = ref.current
@@ -18,7 +14,7 @@ export function useReveal(ref: RefObject<HTMLElement | null>) {
       (entries) => {
         entries.forEach((entry) => {
           if (!entry.isIntersecting) return
-          entry.target.classList.add('isVisible')
+          entry.target.setAttribute('data-visible', 'true')
           io.unobserve(entry.target)
         })
       },

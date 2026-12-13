@@ -28,18 +28,17 @@ const viewButtons = [
   { cols: 4, viewBox: '0 0 35 17', className: css.pviewBtnFour },
 ]
 
-/*  Скільки карток у ряд (mobile first):
-    < 768px      : 1 або 2 (за замовч. 1 → 3 картки; при 2 в ряд → 4 картки)
-    768–1439px   : 2 або 3 (за замовч. 3)
-    1440px+      : 3 або 4 (за замовч. 4) */
 const COLS_BY_BREAKPOINT = {
   mobile: { def: 1, list: [1, 2] },
   tablet: { def: 3, list: [2, 3] },
   desktop: { def: 4, list: [3, 4] },
 } as const
 
-const MOBILE_STEP_1 = 3
-const MOBILE_STEP_2 = 4
+const STEP: Record<string, Record<number, number>> = {
+  mobile: { 1: 3, 2: 4 },
+  tablet: { 2: 4, 3: 6 },
+  desktop: { 3: 9, 4: 12 },
+}
 
 function sortProducts(products: CatalogProduct[], sort: Sort) {
   const indexed = products.map((product, order) => ({ product, order }))
@@ -65,16 +64,14 @@ export default function Catalog() {
   const isTablet = useMediaQuery('(min-width: 768px)')
   const isDesktop = useMediaQuery('(min-width: 1440px)')
   const breakpoint = isDesktop ? 'desktop' : isTablet ? 'tablet' : 'mobile'
-  const isMobile = breakpoint === 'mobile'
 
   const [filter, setFilter] = useState<Filter>('all')
   const [sort, setSort] = useState<Sort>('featured')
   const [sortOpen, setSortOpen] = useState(false)
-  // вибір кількості в ряд пам'ятається окремо для кожного breakpoint
   const [chosenCols, setChosenCols] = useState<Partial<Record<string, number>>>(
     {},
   )
-  // скільки разів натиснули "Show More"; скидається при зміні фільтра / колонок
+
   const [more, setMore] = useState({ key: '', clicks: 0 })
 
   useReveal(sectionRef)
@@ -86,22 +83,21 @@ export default function Catalog() {
       ? picked
       : def
 
-  const step = isMobile && cols === 2 ? MOBILE_STEP_2 : MOBILE_STEP_1
+  const step = STEP[breakpoint][cols]
   const moreKey = `${breakpoint}|${filter}|${cols}`
   const clicks = more.key === moreKey ? more.clicks : 0
 
   const matched = sortProducts(catalogProducts, sort).filter(
     (p) => filter === 'all' || p.categories.includes(filter),
   )
-  const visible = isMobile ? matched.slice(0, step * (clicks + 1)) : matched
-  const hasMore = isMobile && visible.length < matched.length
+  const visible = matched.slice(0, step * (clicks + 1))
+  const hasMore = visible.length < matched.length
 
   const count =
     filter === 'all'
       ? `${catalogProducts.length} products`
       : `${matched.length} ${matched.length === 1 ? 'product' : 'products'}`
 
-  // dropdown сортування: закриття кліком поза ним і Escape
   useEffect(() => {
     if (!sortOpen) return
     const onClick = (e: MouseEvent) => {

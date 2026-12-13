@@ -198,7 +198,7 @@ figure {
     transform 0.9s var(--ease);
   transition-delay: var(--d, 0ms);
 }
-.reveal.isVisible {
+.reveal[data-visible='true'] {
   opacity: 1;
   transform: none;
 }

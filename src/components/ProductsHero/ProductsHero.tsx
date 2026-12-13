@@ -1,18 +1,14 @@
 import { useRef } from 'react'
 import { useParallax } from '@/hooks/useParallax'
-import { useReveal } from '@/hooks/useReveal'
-import { cssVars } from '@/utils/cssVars'
 import css from './ProductsHero.module.css'
 
 export default function ProductsHero() {
-  const sectionRef = useRef<HTMLElement>(null)
   const imgRef = useRef<HTMLImageElement>(null)
 
-  useReveal(sectionRef)
   useParallax(imgRef)
 
   return (
-    <section className={css.hero} id="hero" ref={sectionRef}>
+    <section className={css.hero} id="hero">
       <picture>
         <source
           media="(max-width: 520px)"
@@ -32,13 +28,8 @@ export default function ProductsHero() {
       <div className={css.heroShade}></div>
 
       <div className={css.heroContent}>
-        <h1 className={`${css.heroTitle} reveal`}>
-          Everyday wellness essentials.
-        </h1>
-        <p
-          className={`${css.heroNote} reveal`}
-          style={cssVars({ '--d': '120ms' })}
-        >
+        <h1 className={css.heroTitle}>Everyday wellness essentials.</h1>
+        <p className={css.heroNote}>
           Chosen by our nutritionists for your everyday routine.
         </p>
       </div>
