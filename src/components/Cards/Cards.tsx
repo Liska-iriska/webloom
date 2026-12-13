@@ -18,7 +18,7 @@ export default function Cards() {
       >
         <img
           className={css.cardImg}
-          src="/images/capsules-with-greens-on-moss.png"
+          src="/images/capsules-with-greens-on-moss.webp"
           alt=""
         />
         <div className={css.cardText}>
@@ -40,7 +40,7 @@ export default function Cards() {
       >
         <img
           className={css.cardImg}
-          src="/images/avocado-and-spinach-flatlay.png"
+          src="/images/avocado-and-spinach-flatlay.webp"
           alt=""
         />
         <div className={css.cardText}>
@@ -63,11 +63,11 @@ export default function Cards() {
         <picture>
           <source
             media="(max-width: 560px)"
-            srcSet="/images/woman-workout-with-dumbbell-by-sea-mobile.png"
+            srcSet="/images/woman-workout-with-dumbbell-by-sea-mobile.webp"
           />
           <img
             className={css.cardImg}
-            src="/images/woman-workout-with-dumbbell-by-sea.png"
+            src="/images/woman-workout-with-dumbbell-by-sea.webp"
             alt=""
           />
         </picture>

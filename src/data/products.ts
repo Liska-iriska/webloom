@@ -37,7 +37,7 @@ export const catalogProducts: CatalogProduct[] = [
     price: 26,
     categories: ['daily-rituals'],
     categoryLabel: 'daily rituals',
-    image: '/images/product-kettlebell-7kg-gray.png',
+    image: '/images/product-kettlebell-7kg-gray.webp',
     alt: 'Gray 7 kg kettlebell',
   },
   {
@@ -46,7 +46,7 @@ export const catalogProducts: CatalogProduct[] = [
     price: 35,
     categories: ['daily-rituals'],
     categoryLabel: 'daily rituals',
-    image: '/images/product-dumbbells-1kg-deep-moss.png',
+    image: '/images/product-dumbbells-1kg-deep-moss.webp',
     alt: 'Pair of 1 kg dumbbells in deep moss green',
   },
   {
@@ -55,7 +55,7 @@ export const catalogProducts: CatalogProduct[] = [
     price: 79,
     categories: ['nutrition-tools'],
     categoryLabel: 'nutrition tools',
-    image: '/images/product-webloom-cookbook.png',
+    image: '/images/product-webloom-cookbook.webp',
     alt: 'WEBLOOM nutrition studio cookbook',
   },
   {
@@ -64,7 +64,7 @@ export const catalogProducts: CatalogProduct[] = [
     price: 45,
     categories: ['nutrition-tools'],
     categoryLabel: 'nutrition tools',
-    image: '/images/product-plate-4-section-gray.png',
+    image: '/images/product-plate-4-section-gray.webp',
     alt: '4-section divided plate in gray',
   },
   {
@@ -73,7 +73,7 @@ export const catalogProducts: CatalogProduct[] = [
     price: 26,
     categories: ['hydration'],
     categoryLabel: 'hydration',
-    image: '/images/product-glass-bottle-deep-moss.png',
+    image: '/images/product-glass-bottle-deep-moss.webp',
     alt: 'Glass bottle with a deep moss silicone sleeve and bamboo lid',
   },
   {
@@ -83,7 +83,7 @@ export const catalogProducts: CatalogProduct[] = [
     oldPrice: 312,
     categories: ['daily-rituals', 'sets'],
     categoryLabel: 'daily rituals',
-    image: '/images/product-wellness-cookbook-set.png',
+    image: '/images/product-wellness-cookbook-set.webp',
     alt: 'Yoga mat, dumbbells and the WEBLOOM cookbook set',
   },
   {
@@ -92,7 +92,7 @@ export const catalogProducts: CatalogProduct[] = [
     price: 45,
     categories: ['nutrition-tools'],
     categoryLabel: 'nutrition tools',
-    image: '/images/product-plate-4-section-deep-moss.png',
+    image: '/images/product-plate-4-section-deep-moss.webp',
     alt: '4-section divided plate in deep moss green',
   },
   {
@@ -101,7 +101,7 @@ export const catalogProducts: CatalogProduct[] = [
     price: 26,
     categories: ['daily-rituals'],
     categoryLabel: 'daily rituals',
-    image: '/images/product-kettlebell-3kg-deep-moss.png',
+    image: '/images/product-kettlebell-3kg-deep-moss.webp',
     alt: 'Deep moss 3 kg kettlebell',
   },
   {
@@ -110,7 +110,7 @@ export const catalogProducts: CatalogProduct[] = [
     price: 45,
     categories: ['nutrition-tools'],
     categoryLabel: 'nutrition tools',
-    image: '/images/product-plate-3-section-deep-moss.png',
+    image: '/images/product-plate-3-section-deep-moss.webp',
     alt: '3-section divided plate in deep moss green',
   },
   {
@@ -119,7 +119,7 @@ export const catalogProducts: CatalogProduct[] = [
     price: 26,
     categories: ['hydration'],
     categoryLabel: 'hydration',
-    image: '/images/product-glass-bottle-gray.png',
+    image: '/images/product-glass-bottle-gray.webp',
     alt: 'Glass bottle with a gray silicone sleeve and bamboo lid',
   },
   {
@@ -128,7 +128,7 @@ export const catalogProducts: CatalogProduct[] = [
     price: 36,
     categories: ['daily-rituals'],
     categoryLabel: 'daily rituals',
-    image: '/images/product-fitness-mat-gray.png',
+    image: '/images/product-fitness-mat-gray.webp',
     alt: 'Rolled gray fitness mat',
   },
   {
@@ -137,7 +137,7 @@ export const catalogProducts: CatalogProduct[] = [
     price: 36,
     categories: ['daily-rituals'],
     categoryLabel: 'daily rituals',
-    image: '/images/product-fitness-mat-deep-moss.png',
+    image: '/images/product-fitness-mat-deep-moss.webp',
     alt: 'Rolled deep moss fitness mat',
   },
 ]
@@ -147,14 +147,14 @@ export const featuredProducts: FeaturedProduct[] = [
     id: 12,
     name: '3-section divided plate (deep moss)',
     price: 45,
-    image: '/images/product-plate-3-section-deep-moss2.png',
+    image: '/images/product-plate-3-section-deep-moss2.webp',
     alt: '3-section divided plate in deep moss green',
   },
   {
     id: 40,
     name: 'Glass bottle (deep moss)',
     price: 26,
-    image: '/images/product-glass-bottle-deep-moss2.png',
+    image: '/images/product-glass-bottle-deep-moss2.webp',
     alt: 'Glass bottle with a deep moss silicone sleeve and bamboo lid',
   },
   {
@@ -164,7 +164,7 @@ export const featuredProducts: FeaturedProduct[] = [
     oldPrice: 312,
     badge: 'Sale',
     wide: true,
-    image: '/images/product-wellness-cookbook-set2.png',
+    image: '/images/product-wellness-cookbook-set2.webp',
     alt: 'Yoga mat, dumbbells and the WEBLOOM cookbook set',
   },
 ]

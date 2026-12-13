@@ -7,15 +7,15 @@ import css from './Intro.module.css'
 
 const trio = [
   {
-    src: '/images/salad-bowl-top-view.png',
+    src: '/images/salad-bowl-top-view.webp',
     alt: 'Fresh salad bowl, top view',
   },
   {
-    src: '/images/green-juice-bottle-in-hand.png',
+    src: '/images/green-juice-bottle-in-hand.webp',
     alt: 'Hand holding a green juice bottle',
   },
   {
-    src: '/images/green-kettlebell-3kg.png',
+    src: '/images/green-kettlebell-3kg.webp',
     alt: 'Green 3 kg kettlebell',
   },
 ]
@@ -56,19 +56,19 @@ export default function Intro() {
           Nutrition is the foundation{' '}
           <img
             className="inlineImg"
-            src="/images/inline-avocado-circle.png"
+            src="/images/inline-avocado-circle.webp"
             alt=""
           />{' '}
           for lasting health, real strength{' '}
           <img
             className="inlineImg"
-            src="/images/inline-yellow-flowers-circle.png"
+            src="/images/inline-yellow-flowers-circle.webp"
             alt=""
           />
           , and inner balance{' '}
           <img
             className="inlineImg"
-            src="/images/inline-moss-leaf-circle.png"
+            src="/images/inline-moss-leaf-circle.webp"
             alt=""
           />{' '}
           in everyday life.

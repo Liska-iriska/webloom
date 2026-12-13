@@ -15,14 +15,17 @@ export default function ProductsHero() {
     <section className={css.hero} id="hero" ref={sectionRef}>
       <picture>
         <source
-          media="(max-width: 1500px)"
-          srcSet="/images/products-hero-woman-in-grass.png"
+          media="(max-width: 767px)"
+          srcSet="/images/products-hero-mobile-woman-in-grass1.webp"
         />
-        <source media="(max-width: 767px)" srcSet="/images/tablet-woman.png" />
+        <source
+          media="(max-width: 1500px)"
+          srcSet="/images/tablet-woman.webp"
+        />
         <img
           ref={imgRef}
           className={css.heroImg}
-          src="/images/products-hero-woman-in-grass1.png"
+          src="/images/products-hero-woman-in-grass.webp"
           alt="Woman lying in the grass"
         />
       </picture>

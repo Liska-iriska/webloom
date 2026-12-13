@@ -15,10 +15,10 @@ export default function Footer() {
   return (
     <section className={css.cta} id="contacts" ref={sectionRef}>
       <picture>
-        <source media="(max-width: 767px)" srcSet="/images/footer.png" />
+        <source media="(max-width: 767px)" srcSet="/images/footer.webp" />
         <img
           className={css.ctaBg}
-          src="/images/blurred-green-hills-background.png"
+          src="/images/blurred-green-hills-background.webp"
           alt="Blurred green hills background"
         />
       </picture>
@@ -28,7 +28,7 @@ export default function Footer() {
           Ready to start your personal nutrition longevity
           <img
             className="inlineImg inlineImgPill"
-            src="/images/inline-moss-pill.png"
+            src="/images/inline-moss-pill.webp"
             alt="Inline moss pill"
           />{' '}
           journey today?

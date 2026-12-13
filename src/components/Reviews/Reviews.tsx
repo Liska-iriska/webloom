@@ -23,7 +23,7 @@ export default function Reviews() {
       <div className={css.reviewsGrid}>
         <figure className={`${css.reviewsPortrait} reveal`}>
           <img
-            src="/images/woman-portrait-birch-forest.png"
+            src="/images/woman-portrait-birch-forest.webp"
             alt="Portrait of a smiling client in a birch forest"
           />
           <figcaption className={`glass glassWarm ${css.quote}`}>
@@ -57,10 +57,10 @@ export default function Reviews() {
             <picture>
               <source
                 media="(max-width: 1440px)"
-                srcSet="/images/phone-2.png"
+                srcSet="/images/phone-2.webp"
               />
               <img
-                src="/images/phone-mockup-testimonials.png"
+                src="/images/phone-mockup-testimonials.webp"
                 alt="Phone showing client testimonials"
               />
             </picture>
@@ -70,7 +70,7 @@ export default function Reviews() {
             style={cssVars({ '--d': '200ms' })}
           >
             <img
-              src="/images/yoga-mat-and-green-dumbbells.png"
+              src="/images/yoga-mat-and-green-dumbbells.webp"
               alt="Green yoga mat and dumbbells"
             />
           </figure>

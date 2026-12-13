@@ -30,7 +30,7 @@ export default function ProductsGallery() {
           className={`${css.pgalleryItem} ${css.pgalleryItemSide} ${css.pgalleryItemLeft} reveal`}
         >
           <img
-            src="/images/gallery-glass-bottle-on-palm-leaf.png"
+            src="/images/gallery-glass-bottle-on-palm-leaf.webp"
             alt="Glass bottle with a bamboo lid next to a palm leaf"
             loading="lazy"
           />
@@ -40,7 +40,7 @@ export default function ProductsGallery() {
           style={cssVars({ '--d': '100ms' })}
         >
           <img
-            src="/images/gallery-wellness-set-on-white.png"
+            src="/images/gallery-wellness-set-on-white.webp"
             alt="Kettlebell, cookbook, glass bottles, dumbbells, mint and lime on a white surface"
             loading="lazy"
           />
@@ -50,7 +50,7 @@ export default function ProductsGallery() {
           style={cssVars({ '--d': '200ms' })}
         >
           <img
-            src="/images/gallery-egg-salad-bowl-on-marble.png"
+            src="/images/gallery-egg-salad-bowl-on-marble.webp"
             alt="Bowl of spinach salad with an egg on a marble table"
             loading="lazy"
           />

@@ -12,10 +12,10 @@ export default function Photo() {
   return (
     <section className={css.photo} id="fresh" ref={ref}>
       <picture>
-        <source media="(max-width: 500px)" srcSet="/images/mobile-hands.png" />
+        <source media="(max-width: 500px)" srcSet="/images/mobile-hands.webp" />
         <img
           className={css.photoImg}
-          src="/images/hands-holding-green-sprout.png"
+          src="/images/hands-holding-green-sprout.webp"
           alt="Hands holding a green sprout"
         />
       </picture>

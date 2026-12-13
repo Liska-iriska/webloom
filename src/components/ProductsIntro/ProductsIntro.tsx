@@ -15,19 +15,19 @@ export default function ProductsIntro() {
         Great tools are the support
         <img
           className={`inlineImg ${css.pintroImg}`}
-          src="/images/inline-lime-circle.png"
+          src="/images/inline-lime-circle.webp"
           alt=""
         />{' '}
         for balanced meals, easy hydration
         <img
           className={`inlineImg ${css.pintroImg} ${css.pintroImgSp}`}
-          src="/images/inline-bottle-mint-circle.png"
+          src="/images/inline-bottle-mint-circle.webp"
           alt=""
         />
         , and daily rituals
         <img
           className={`inlineImg ${css.pintroImg}`}
-          src="/images/inline-waterfall-circle.png"
+          src="/images/inline-waterfall-circle.webp"
           alt=""
         />{' '}
         every day.
@@ -36,7 +36,7 @@ export default function ProductsIntro() {
       <div className={css.pfeature}>
         <figure className={`${css.pfeatureImg} reveal`}>
           <img
-            src="/images/feature-glass-bottle-with-limes.png"
+            src="/images/feature-glass-bottle-with-limes.webp"
             alt="Green glass bottle with a bamboo lid surrounded by limes and mint"
           />
         </figure>

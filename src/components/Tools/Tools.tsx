@@ -14,7 +14,7 @@ export default function Tools() {
       <div className={css.toolsGrid}>
         <figure className={`${css.toolsImg} reveal`}>
           <img
-            src="/images/water-bottle-by-mossy-waterfall.png"
+            src="/images/water-bottle-by-mossy-waterfall.webp"
             alt="Green water bottle on moss by a waterfall"
           />
         </figure>

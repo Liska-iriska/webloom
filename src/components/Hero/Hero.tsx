@@ -17,12 +17,12 @@ export default function Hero() {
       <picture>
         <source
           media="(max-width: 768px)"
-          srcSet="/images/hero-mobile-woman-lying-on-moss-forest.png"
+          srcSet="/images/hero-mobile-woman-lying-on-moss-forest.webp"
         />
         <img
           ref={imgRef}
           className={css.heroImg}
-          src="/images/hero-woman-lying-on-moss-forest.png"
+          src="/images/hero-woman-lying-on-moss-forest.webp"
           alt="Woman lying on moss in a forest"
         />
       </picture>

@@ -12,9 +12,9 @@ npm run dev
 ```
 public/logo.svg
 public/sprite.svg
-public/images/*.png
+public/images/*.webp
 ```
-У коді: `/logo.svg`, `/sprite.svg#icon-…`, `/images/….png`.
+У коді: `/logo.svg`, `/sprite.svg#icon-…`, `/images/….webp`.
 
 ## Структура
 ```
