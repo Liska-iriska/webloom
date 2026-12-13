@@ -74,7 +74,7 @@
   position: absolute;
   left: 28px;
   bottom: 28px;
-  width: min(302px, calc(100% - 56px));
+  right: 28px;
   height: fit-content;
   padding: 24px 0;
 }
