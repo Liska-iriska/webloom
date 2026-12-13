@@ -91,7 +91,7 @@
   height: 100%;
 }
 
-/* ---------- grid (каталог) ---------- */
+/* ---------- grid  ---------- */
 .pcardGrid {
   aspect-ratio: 370 / 516;
 }
@@ -101,7 +101,6 @@
   height: 67.8%;
 }
 
-/* ---------- grid, 2 в ряд ---------- */
 .pcardGrid.pcardCols2 {
   aspect-ratio: 1 / 1.45;
   padding: 16px;

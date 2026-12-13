@@ -4,6 +4,7 @@
 .pintro .pintroHeadline {
   font-size: var(--h);
   line-height: 108%;
+  text-wrap: balance;
 }
 .pintro .pintroImg {
   display: none;

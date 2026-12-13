@@ -30,7 +30,7 @@ export default function ProductsIntro() {
           src="/images/inline-waterfall-circle.webp"
           alt=""
         />{' '}
-        every day.
+        every&nbsp;day.
       </h2>
 
       <div className={css.pfeature}>
