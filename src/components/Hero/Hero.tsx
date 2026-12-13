@@ -16,8 +16,12 @@ export default function Hero() {
     <section className={css.hero} id="hero" ref={sectionRef}>
       <picture>
         <source
-          media="(max-width: 768px)"
+          media="(max-width: 520px)"
           srcSet="/images/hero-mobile-woman-lying-on-moss-forest.webp"
+        />
+        <source
+          media="(max-width: 1500px)"
+          srcSet="/images/main-tablet-hero.webp"
         />
         <img
           ref={imgRef}
