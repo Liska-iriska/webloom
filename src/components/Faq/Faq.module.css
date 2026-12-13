@@ -79,10 +79,11 @@
 .accA {
   display: grid;
   grid-template-rows: 0fr;
-  transition: grid-template-rows 0.8s var(--ease);
+  transition: grid-template-rows 0.6s var(--ease) 0.3s;
 }
 .accItem.isOpen .accA {
   grid-template-rows: 1fr;
+  transition: grid-template-rows 0.8s var(--ease);
 }
 .accInner {
   overflow: hidden;
@@ -99,15 +100,18 @@
   opacity: 0;
   transform: translateY(-8px);
   transition:
-    clip-path 0.8s var(--ease),
-    opacity 0.5s,
-    transform 0.8s var(--ease);
+    clip-path 0.6s var(--ease),
+    opacity 0s 0.6s,
+    transform 0.6s var(--ease);
 }
 .accItem.isOpen .accInner p {
   clip-path: inset(0 0 0 0);
   opacity: 1;
   transform: none;
-  transition-delay: 0.2s;
+  transition:
+    clip-path 0.8s var(--ease) 0.2s,
+    opacity 0.5s 0.2s,
+    transform 0.8s var(--ease) 0.2s;
 }
 
 /* Mobile — 390px+ */
