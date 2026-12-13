@@ -15,8 +15,8 @@ export default function ProductsHero() {
     <section className={css.hero} id="hero" ref={sectionRef}>
       <picture>
         <source
-          media="(max-width: 767px)"
-          srcSet="/images/products-hero-mobile-woman-in-grass1.webp"
+          media="(max-width: 520px)"
+          srcSet="/images/products-hero-mobile-woman-in-grass.webp"
         />
         <source
           media="(max-width: 1500px)"
