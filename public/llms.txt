@@ -1,0 +1,16 @@
+# WEBLOOM
+
+> A multi-page nutrition studio website built with React 19, TypeScript, Vite, and React Router.
+
+WEBLOOM is dedicated to nutrition, holistic wellness approaches, and a curated product catalog. The website features a Home page (`/`) and a Products page (`/products`) with filtering, sorting, and interactive product cards.
+
+## Site Pages
+- [Home Page](https://example.com/): Overview of the studio, key sections, metrics, reviews, and FAQ.
+- [Product Catalog](https://example.com/products): Full list of products with filtering, sorting, and detailed product cards.
+
+## Key Home Page Sections
+- [About the Studio](https://example.com/#about): Introductory section and general overview of WEBLOOM.
+- [Back to Top](https://example.com/#top): Navigation anchor to the top of the page.
+
+## Additional Resources
+- [Products Directory](https://example.com/products): Overview of available catalog items and studio offerings.

@@ -1,45 +1,46 @@
 # WEBLOOM
 
-Багатосторінковий сайт вигаданої студії нутриціології. React 19 + TypeScript + Vite + React Router + CSS Modules.
+A multi-page website for a fictional nutrition studio built with React 19, TypeScript, Vite, React Router, and CSS Modules.
 
-## Запуск
-```
+## Getting Started
+```bash
 npm install
 npm run dev
 ```
 
-## public/
+## `public/`
 ```
 public/logo.svg
 public/sprite.svg
 public/images/*.webp
+public/llms.txt
 ```
-У коді: `/logo.svg`, `/sprite.svg#icon-…`, `/images/….webp`.
+Referenced in code as: `/logo.svg`, `/sprite.svg#icon-…`, `/images/….webp`.
 
-## Структура
+## Project Structure
 ```
 src/
-  index.css            normalize + спільні класи (btn, pill, glass, reveal, label, headline…)
+  index.css            normalize + shared utility classes (btn, pill, glass, reveal, label, headline…)
   components/
-    App, Layout        Header + Faq + Footer спільні для "/" і "/products"
+    App, Layout        Header + Faq + Footer shared between "/" and "/products"
     Header, Faq, Footer, Modal, ScrollManager
-    Hero, Intro, Cards, Gauge, Metric, Photo, Tools, Reviews        (головна)
+    Hero, Intro, Cards, Gauge, Metric, Photo, Tools, Reviews        (Home page)
     ProductsHero, ProductsIntro, ProductsFavourites,
     ProductsGallery, Catalog, ProductCard                           (/products)
   pages/               HomePage, ProductsPage
   hooks/               useReveal, useInView, useCountUp, useParallax, useScrolled, useMediaQuery
-  context/             ModalContext (openModal з будь-якого місця)
+  context/             ModalContext (openModal from anywhere)
   data/                products.ts, faq.ts
 ```
 
-## Куди переїхав js/main.js і js/products.js
-| Було | Стало |
+## Where `js/main.js` and `js/products.js` Moved
+| Before | After |
 | --- | --- |
-| header: glass після скролу, burger, Escape | `Header` + `useScrolled` |
-| smooth anchor scroll (#about, #top) | `ScrollManager` |
-| модалка `[data-modal]` | `Modal`, `ModalProvider`, `useModal()` |
-| FAQ акордеон | `Faq` (state `openIndex`) |
+| header: glass on scroll, burger menu, Escape | `Header` + `useScrolled` |
+| smooth anchor scroll (`#about`, `#top`) | `ScrollManager` |
+| modal `[data-modal]` | `Modal`, `ModalProvider`, `useModal()` |
+| FAQ accordion | `Faq` (`openIndex` state) |
 | reveal on scroll | `useReveal` |
 | gauge + counters | `Gauge`, `Metric`, `useInView`, `useCountUp` |
 | hero parallax | `useParallax` (`Hero`, `ProductsHero`) |
-| фільтри, сортування, 1–4 в ряд, Show More | `Catalog` + `data/products.ts` |
+| filters, sorting, 1–4 per row, Show More | `Catalog` + `data/products.ts` |
