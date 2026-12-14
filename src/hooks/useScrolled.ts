@@ -1,6 +1,5 @@
 import { useEffect, useState } from 'react'
 
-/** true, коли сторінку прокрутили нижче threshold px */
 export function useScrolled(threshold = 60) {
   const [scrolled, setScrolled] = useState(false)
 

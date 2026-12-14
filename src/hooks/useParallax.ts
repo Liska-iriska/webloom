@@ -1,7 +1,6 @@
 import { useEffect, type RefObject } from 'react'
 import { usePrefersReducedMotion } from './useMediaQuery'
 
-/** Паралакс для hero-картинки (як у main.js: scrollY * 0.18, scale 1.08) */
 export function useParallax(ref: RefObject<HTMLElement | null>) {
   const reduceMotion = usePrefersReducedMotion()
 

@@ -1,12 +1,6 @@
 import { useEffect, useRef } from 'react'
 import { useLocation } from 'react-router-dom'
 
-/**
- * Заміна "smooth anchor scroll" з main.js для React Router:
- * - зміна сторінки → скрол нагору миттєво (або до #hash)
- * - клік по #hash / logo на тій самій сторінці → плавний скрол
- * (плавність/вимкнення при reduced-motion керує `scroll-behavior` у index.css)
- */
 export default function ScrollManager() {
   const { pathname, hash, key } = useLocation()
   const prevPath = useRef<string | null>(null)

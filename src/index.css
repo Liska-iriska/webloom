@@ -1,5 +1,4 @@
 :root {
-  /* --- токени з Figma --- */
   --font-family: 'Inter', sans-serif;
   --second-family: 'Epilogue', sans-serif;
   --black-text: #1a1f14;
@@ -141,7 +140,7 @@ figure {
   outline-offset: 3px;
 }
 
-/* ---------- Pills (фільтри / вкладки) ---------- */
+/* ---------- Pills---------- */
 .pill {
   display: inline-flex;
   align-items: center;
@@ -189,7 +188,7 @@ figure {
   background: rgba(239, 242, 247, 0.1);
 }
 
-/* ---------- Scroll reveal (клас isVisible додає хук useReveal) ---------- */
+/* ---------- Scroll reveal  ---------- */
 .reveal {
   opacity: 0;
   transform: translateY(26px);

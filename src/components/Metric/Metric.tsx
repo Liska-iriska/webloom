@@ -5,7 +5,6 @@ import { cssVars } from '@/utils/cssVars'
 import css from './Metric.module.css'
 
 interface MetricProps {
-  /** відсоток; він же висота стовпчика в px */
   value: number
   name: ReactNode
 }

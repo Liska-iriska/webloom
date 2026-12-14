@@ -5,10 +5,8 @@ import { cssVars } from '@/utils/cssVars'
 import css from './Gauge.module.css'
 
 interface GaugeProps {
-  /** наскільки заповнена дуга, 0-100 */
-  fill: number
-  /** число, яке відраховується в центрі */
-  value: number
+    fill: number
+   value: number
   caption: string
 }
 

@@ -3,7 +3,6 @@ import { usePrefersReducedMotion } from './useMediaQuery'
 
 const DURATION = 1500
 
-/** Рахує від 0 до `end` (ease-out cubic), поки active = true; інакше 0 */
 export function useCountUp(end: number, active: boolean) {
   const reduceMotion = usePrefersReducedMotion()
   const [progress, setProgress] = useState(0)
