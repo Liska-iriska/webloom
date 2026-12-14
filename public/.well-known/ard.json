@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ard.org/schema/v1.json",
+  "version": "1.0",
+  "name": "WEBLOOM",
+  "description": "A multi-page nutrition studio website with a curated product catalog.",
+  "resources": [
+    {
+      "name": "llms-txt",
+      "type": "documentation",
+      "url": "/llms.txt",
+      "description": "Markdown overview of WEBLOOM pages and structure for AI agents."
+    }
+  ]
+}

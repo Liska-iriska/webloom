@@ -28,7 +28,7 @@ export default function Reviews() {
             loading="lazy"
           />
           <figcaption className={`glass glassWarm ${css.quote}`}>
-            <div className={css.stars} aria-label="5-stars">
+            <div className={css.stars} role="img" aria-label="5 out of 5 stars">
               {STARS.map((i) => (
                 <svg
                   key={i}
