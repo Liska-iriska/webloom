@@ -20,6 +20,7 @@ export default function Footer() {
           className={css.ctaBg}
           src="/images/blurred-green-hills-background.webp"
           alt="Blurred green hills background"
+          loading="lazy"
         />
       </picture>
 
@@ -30,6 +31,7 @@ export default function Footer() {
             className="inlineImg inlineImgPill"
             src="/images/inline-moss-pill.webp"
             alt="Inline moss pill"
+            loading="lazy"
           />{' '}
           journey today?
         </h2>
@@ -61,7 +63,12 @@ export default function Footer() {
             Contacts
           </button>
         </nav>
-        <img className={css.footerLogo} src="/logo.svg" alt="WEBLOOM Logo" />
+        <img
+          className={css.footerLogo}
+          src="/logo.svg"
+          alt="WEBLOOM Logo"
+          loading="lazy"
+        />
       </footer>
     </section>
   )

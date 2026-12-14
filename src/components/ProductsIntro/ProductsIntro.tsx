@@ -16,19 +16,22 @@ export default function ProductsIntro() {
         <img
           className={`inlineImg ${css.pintroImg}`}
           src="/images/inline-lime-circle.webp"
-          alt=""
+          alt="inline lime circle"
+          loading="lazy"
         />{' '}
         for balanced meals, easy hydration
         <img
           className={`inlineImg ${css.pintroImg} ${css.pintroImgSp}`}
           src="/images/inline-bottle-mint-circle.webp"
-          alt=""
+          alt="inline bottle with mint"
+          loading="lazy"
         />
         , and daily rituals
         <img
           className={`inlineImg ${css.pintroImg}`}
           src="/images/inline-waterfall-circle.webp"
-          alt=""
+          alt="inline waterfall circle"
+          loading="lazy"
         />{' '}
         every&nbsp;day.
       </h2>
@@ -38,6 +41,7 @@ export default function ProductsIntro() {
           <img
             src="/images/feature-glass-bottle-with-limes.webp"
             alt="Green glass bottle with a bamboo lid surrounded by limes and mint"
+            loading="lazy"
           />
         </figure>
         <div

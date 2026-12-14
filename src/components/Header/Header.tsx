@@ -36,7 +36,7 @@ export default function Header() {
   return (
     <header className={`${css.nav} ${scrolled ? css.isScrolled : ''}`} id="nav">
       <Link to="/" className={css.navLogo} aria-label="WEBLOOM — back to top">
-        <img src="/logo.svg" alt="WEBLOOM" />
+        <img src="/logo.svg" alt="WEBLOOM" fetchPriority="high" />
       </Link>
 
       <nav

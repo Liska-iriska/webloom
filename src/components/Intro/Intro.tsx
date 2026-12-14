@@ -45,7 +45,7 @@ export default function Intro() {
               className={`${css.trioItem} reveal`}
               style={cssVars({ '--d': `${i * 100}ms` })}
             >
-              <img src={src} alt={alt} />
+              <img src={src} alt={alt} loading="lazy" />
             </figure>
           ))}
         </div>
@@ -57,19 +57,22 @@ export default function Intro() {
           <img
             className="inlineImg"
             src="/images/inline-avocado-circle.webp"
-            alt=""
+            alt="inline avocado circle"
+            loading="lazy"
           />{' '}
           for lasting health, real strength{' '}
           <img
             className="inlineImg"
             src="/images/inline-yellow-flowers-circle.webp"
-            alt=""
+            alt="inline yellow flowers circle"
+            loading="lazy"
           />
           , and inner balance{' '}
           <img
             className="inlineImg"
             src="/images/inline-moss-leaf-circle.webp"
-            alt=""
+            alt="inline moss leaf circle"
+            loading="lazy"
           />{' '}
           in everyday life.
         </h2>

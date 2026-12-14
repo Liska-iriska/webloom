@@ -25,6 +25,7 @@ export default function Reviews() {
           <img
             src="/images/woman-portrait-birch-forest.webp"
             alt="Portrait of a smiling client in a birch forest"
+            loading="lazy"
           />
           <figcaption className={`glass glassWarm ${css.quote}`}>
             <div className={css.stars} aria-label="5 out of 5 stars">
@@ -62,6 +63,7 @@ export default function Reviews() {
               <img
                 src="/images/phone-mockup-testimonials.webp"
                 alt="Phone showing client testimonials"
+                loading="lazy"
               />
             </picture>
           </figure>
@@ -72,6 +74,7 @@ export default function Reviews() {
             <img
               src="/images/yoga-mat-and-green-dumbbells.webp"
               alt="Green yoga mat and dumbbells"
+              loading="lazy"
             />
           </figure>
         </div>

@@ -19,7 +19,8 @@ export default function Cards() {
         <img
           className={css.cardImg}
           src="/images/capsules-with-greens-on-moss.webp"
-          alt=""
+          alt="Capsules with greens on moss"
+          loading="lazy"
         />
         <div className={css.cardText}>
           <h3>Personal strategy</h3>
@@ -41,7 +42,8 @@ export default function Cards() {
         <img
           className={css.cardImg}
           src="/images/avocado-and-spinach-flatlay.webp"
-          alt=""
+          loading="lazy"
+          alt="avocado and spinach flatlay"
         />
         <div className={css.cardText}>
           <h3>Custom meal plan</h3>
@@ -68,7 +70,8 @@ export default function Cards() {
           <img
             className={css.cardImg}
             src="/images/woman-workout-with-dumbbell-by-sea.webp"
-            alt=""
+            loading="lazy"
+            alt="Woman doing workout with dumbbell by the sea"
           />
         </picture>
         <div className={css.cardText}>

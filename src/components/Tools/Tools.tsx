@@ -16,6 +16,7 @@ export default function Tools() {
           <img
             src="/images/water-bottle-by-mossy-waterfall.webp"
             alt="Green water bottle on moss by a waterfall"
+            loading="lazy"
           />
         </figure>
         <div
