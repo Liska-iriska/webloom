@@ -21,6 +21,7 @@ export default function Hero() {
         />
         <img
           ref={imgRef}
+          fetchPriority="high"
           className={css.heroImg}
           src="/images/hero-woman-lying-on-moss-forest.webp"
           alt="Woman lying on moss in a forest"

@@ -20,6 +20,7 @@ export default function ProductsHero() {
         />
         <img
           ref={imgRef}
+          fetchPriority="high"
           className={css.heroImg}
           src="/images/products-hero-woman-in-grass.webp"
           alt="Woman lying in the grass"
